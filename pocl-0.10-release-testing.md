@@ -9,6 +9,8 @@ Steps:
 
 Test log:
 
+## Release candidate 1
+
 | date     | tester       |     platform     |  notes      
 -----------|--------------|------------------|----------------
 2014-08-11 |Pekka J.      |x86_64 example OS | Example entry
