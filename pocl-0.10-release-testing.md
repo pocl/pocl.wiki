@@ -1,0 +1,14 @@
+# Release testing of pocl 0.10
+
+Steps:
+  1. Download the latest release candidate tar ball and unpack it.
+  1. Configure pocl (from **source** directory or a separate **build** directory). Use --prefix to point to the desired installation directory.
+  1. Build and install pocl (make && make install)
+  1. Run the test suite (make check)
+  1. Build and run your favourite OpenCL application with pocl.
+
+Test log:
+
+| date     | tester       |     platform     |  notes      
+-----------|--------------|------------------|----------------
+2014-08-11 |Pekka J.      |x86_64 example OS | Example entry
