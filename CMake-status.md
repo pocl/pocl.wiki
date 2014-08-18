@@ -8,7 +8,7 @@ Just launch `cmake <path-to-pocl-source-dir>` and at the end it prints a summary
 * Tested systems:
    * Debian Sid + x86_64 (clang 3.3, 3.4, 3.5 works)
    * Ubuntu 13.04 + ARMv7 (clang 3.4 from ports.ubuntu.com works)
-   * PC-BSD 10 + x86_66 (clang 3.4 from ports works)
+   * PC-BSD 10 + x86_66 (clang 3.4 from ports & 3.5 from llvm.org works)
    * Mac OS X 10.8 + x86_64 (clang 3.4 and 3.5 from macports work)
 
 ## WIP
