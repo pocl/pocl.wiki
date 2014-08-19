@@ -17,6 +17,8 @@ Just launch `cmake <path-to-pocl-source-dir>` and at the end it prints a summary
 ## Missing features / TODO
 * TCE and Cell have partial (not all) cmake support, but its all untested
 * External test suites
+* Documentation building
+* Cross-compilation
 
 ## Contact
 mogurakun on #pocl @ freenode
