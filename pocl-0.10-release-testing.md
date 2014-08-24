@@ -1,7 +1,7 @@
 # Release testing of pocl 0.10
 
 Steps:
-  1. Download the latest release candidate tar ball from [downloads](https://portablecl.org/downloads) and unpack it.
+  1. Download the latest release candidate tar ball from [downloads](https://portablecl.org/downloads/rc) and unpack it.
   1. Configure pocl (from **source** directory or a separate **build** directory). Use --prefix to point to the desired installation directory.
   1. Build and install pocl (make && make install)
   1. Run the test suite (make check)
