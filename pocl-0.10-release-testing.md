@@ -12,7 +12,7 @@ Test log:
 
 ## 0.10 release candidate 1
 
-| date     | tester       | platform         |LLVM version | pocl built with |   notes                 |   
------------|--------------|------------------|-------------|-----------------|-------------------------|
-|2014-08-11|Pekka J.      |x86_64 example OS | LLVM 3.5    | gcc 4.5         | No problems found       |
+| date     | tester  | platform                |LLVM version | pocl built with |   notes                 |   
+-----------|---------|-------------------------|-------------|-----------------|-------------------------|
+|2014-08-24|Pekka J. |Pentium4 / KUbuntu 12.04 | LLVM 3.4    | gcc 4.6.3       | Unexpected pass (72)    |
 
