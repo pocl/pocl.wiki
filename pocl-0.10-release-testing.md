@@ -16,4 +16,4 @@ Add your results to the test log or send them to a pocl developer who can edit t
 -----------|---------|-------------------------|-------------|-----------------|-------------------------|
 |2014-08-24|Pekka J. |Pentium4 / KUbuntu 12.04 | LLVM 3.4    | gcc 4.6.3 (src dir) | Unexpected pass (72)    |
 |2014-08-24|Pekka J. |Intel Core 2 Duo / Debian 7 | LLVM 3.5    | gcc 4.7.2 (bld dir)  | OK    |
-
+|2014-08-24|Michal B.|AMD FX / archlinux (non-distro opencl headers) | LLVM 3.4.2    | gcc 4.9.1  | OK    |
