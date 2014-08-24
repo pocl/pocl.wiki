@@ -6,6 +6,7 @@ Steps:
   1. Build and install pocl (make && make install)
   1. Run the test suite (make check)
   1. Build and run your favourite OpenCL application with pocl.
+  1. If any issues (especially regressions) are found. Create Github issues of them and link them to the 'notes' entry.
 
 Test log:
 
