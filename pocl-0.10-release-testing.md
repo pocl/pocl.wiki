@@ -6,13 +6,14 @@ Steps:
   1. Build and install pocl (make && make install)
   1. Run the test suite (make check)
   1. Build and run your favourite OpenCL application with pocl.
-  1. If any issues (especially regressions) are found. Create Github issues of them and link them to the 'notes' entry.
+  1. If any issues (especially regressions) are found. Create Github issues of them and link them to the 'notes' entry of the test log.
 
-Test log:
+Add your results to the test log or send them to a pocl developer who can edit this ([check here how  ](http://portablecl.org/discussion.html))
 
 ## 0.10 release candidate 1
 
 | date     | tester  | platform                |LLVM version | pocl built with |   notes                 |   
 -----------|---------|-------------------------|-------------|-----------------|-------------------------|
-|2014-08-24|Pekka J. |Pentium4 / KUbuntu 12.04 | LLVM 3.4    | gcc 4.6.3       | Unexpected pass (72)    |
+|2014-08-24|Pekka J. |Pentium4 / KUbuntu 12.04 | LLVM 3.4    | gcc 4.6.3 (src dir) | Unexpected pass (72)    |
+|2014-08-24|Pekka J. |Intel Core 2 Duo / Debian 7 | LLVM 3.5    | gcc 4.7.2 (bld dir)  | OK    |
 
