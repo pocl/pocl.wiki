@@ -24,3 +24,4 @@ Add your results to the test log or send them to a pocl developer who can edit t
 |2014-08-25|Erik S.  |Linux                    |LLVM 3.5.0rc2|LLVM 3.5.0rc2    | OK                      |
 |2014-08-25|Erik S.  |Cray (running Linux)     |LLVM 3.5.0rc2|LLVM 3.5.0rc2    | OK                      |
 |2014-08-26|Kalle    |Cortex-A9 / Ubuntu 14.04 |LLVM 3.5svn  |gcc 4.8.2        | OK                      |
+|2014-08-28|Kalle R. |Haswell i5 / Fedora 20   |LLVM 3.4     |gcc 4.8.3        | fail 93. pocl configure with --enable-debug |
