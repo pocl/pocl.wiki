@@ -8,7 +8,7 @@ Steps:
   1. Build and run your favourite OpenCL application with pocl.
   1. If any issues (especially regressions) are found. Create Github issues of them and link them to the 'notes' entry of the test log.
 
-Add your results to the test log or send them to a pocl developer who can edit this ([check here how  ](http://portablecl.org/discussion.html))
+Add your results to the test log or send them to a pocl developer who can edit this ([check here how](http://portablecl.org/discussion.html))
 
 ## 0.10 release candidate 1
 
@@ -25,4 +25,4 @@ Add your results to the test log or send them to a pocl developer who can edit t
 |2014-08-25|Erik S.  |Cray (running Linux)     |LLVM 3.5.0rc2|LLVM 3.5.0rc2    | OK                      |
 |2014-08-26|Kalle    |Cortex-A9 / Ubuntu 14.04 |LLVM 3.5svn  |gcc 4.8.2        | OK                      |
 |2014-08-30|Erik S.  |OS X 10.9.4              |LLVM 3.5.0rc4|LLVM 3.5.0rc4    | OK                      |
-|2014-08-31|O. Hartmann |FreeBSD 11.0-CURRENT  |LLVM 3.4.2 |LLVM 3.4.2   | test suite issues (Issue #123)  |
+|2014-08-31|O. Hartmann |FreeBSD 11.0-CURRENT  |LLVM 3.4.2 |LLVM 3.4.2   | test suite ([Github issue](https://github.com/pocl/pocl/issues/123)  |
