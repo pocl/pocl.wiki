@@ -26,3 +26,5 @@ Add your results to the test log or send them to a pocl developer who can edit t
 |2014-08-26|Kalle    |Cortex-A9 / Ubuntu 14.04 |LLVM 3.5svn  |gcc 4.8.2        | OK                      |
 |2014-08-30|Erik S.  |OS X 10.9.4              |LLVM 3.5.0rc4|LLVM 3.5.0rc4    | OK                      |
 |2014-08-31|O. Hartmann |FreeBSD 11.0-CURRENT  |LLVM 3.4.2 |LLVM 3.4.2   | test suite ([Github issue](https://github.com/pocl/pocl/issues/123))  |
+|2014-09-02|Kalle | i7-4770(IvyBridge) / Ubuntu 12.04| LLVM 3.4.2| gcc 4.6.3 | OK |
+|2014-09-02|Kalle | i7-3830K(SandyBridge) / Ubuntu 12.04| LLVM 3.4.2| gcc 4.6.3 | OK |
