@@ -19,3 +19,11 @@ pthread.target_flags:inter-core-i7
 xxxgpu.target_flags:a644
 
 These would be used to both select the correct version of the built-in library and switches to pass to Clang/LLVM/llc.
+
+# Implementation Notes
+
+There could be a set of search paths, both system-wide, and local, which are searched for bitcode libraries. This avoids compiling the bitcode libs for each user in multiuser systems. The user home dir search path should take precedence over the system-wide ones to enable user overriding.
+
+A first step towards this could be to create a separate C/C++ module/binary used to build a kernel bitcode source code to a bitcode. The current build system could use it instead of the makefiles/cmake to create the current bitcode libs. This same binary could then be used by dpkg-reconfigure etc. to build new versions of the library. Another program is needed to detect the best options for the target. This should be separated from the builder binary so it can be manually overridden to enable cross-compiles.
+
+Next, pocl could install versions of the bitcode libs to the system-wide search path for the install-time detected device parameters. The kernel builder should be adapted to look for the bitcode library from the predefined set of search paths. First one should be the build directory (if POCL\_BUILDING is used) to enable developmen/testing without installing pocl.
