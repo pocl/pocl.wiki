@@ -1,3 +1,8 @@
-Welcome to the pocl wiki!
+
+# Feature Ideas and Plans
+
+[Install-time detection of target features](/pocl/pocl/wiki/Install-time-built-kernel-built-in-libraries)
+
+# Release Process
 
 [Testing the latest release](https://github.com/pocl/pocl/wiki/pocl-0.10-release-testing)
