@@ -1,7 +1,6 @@
-
 # Feature Ideas and Plans
 
-[Install-time detection of target features](/pocl/pocl/wiki/Install-time-built-kernel-built-in-libraries)
+[Install-time detection of target features](/pocl/pocl/wiki/Install-time-or-run-time-built-kernel-builtin-libraries)
 
 # Release Process
 
