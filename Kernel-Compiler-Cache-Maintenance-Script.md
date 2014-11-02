@@ -7,6 +7,7 @@ Let's write it in python as it is well adopted and portable. Let's make a script
 The script could be called 'poclcache'.
 
 The following switches (that follow the ccache convetion), in the order of importance should be added:
+
 1. -M set the maximum size of the cache entries in megabytes (M) or gigabytes (G) (for the execution of the script, this needs not to be stored). The default could be 200M.
 1. -c delete files until the the limit of -M is reached. Use "least recently used" policy to delete entries last that have been needed recently.
 1. -C clear the cache completely.
