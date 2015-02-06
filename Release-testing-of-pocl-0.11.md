@@ -37,7 +37,7 @@ Feb 5 2015 | mogu | Xubuntu 14.04 | AMD FX | 3.5ubuntu | gcc 4.8.2 | N(*5) | N(*
 Feb 6 2015 | mogu | Debian Sid | AMD FX | 3.4.2 compiled | gcc 4.9.2 | Y | Y | 
 Feb 6 2015 | mogu | Debian Sid | AMD FX | 3.5.0 compiled | gcc 4.9.2 | Y | Y | 
 Feb 6 2015 | mogu | Debian Sid | AMD FX | 3.6git compiled | gcc 4.9.2 | Y | Y | 
-Feb 6 2015 | pekka | Debian 7 | Core2Duo | 3.6 compiled | gcc 4.7.2 | Y | | 
+Feb 6 2015 | pekka | Debian 7 | Core2Duo | 3.6 compiled | gcc 4.7.2 | Y | | source&build dir tested
 Y: Works (a few (<5) tests may fail)
 N: Fails to compile or very few tests work
 
