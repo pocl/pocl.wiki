@@ -1,6 +1,6 @@
 # Release testing of pocl 0.11
 
-Steps for autotools tests:
+Steps for testing with autotools:
   1. Download the latest release candidate tar ball from [downloads](http://portablecl.org/downloads/) and unpack it.
   2. Configure pocl (from **source** directory or a separate **build** directory). Use --prefix to point to the desired installation directory.
   3. Build and install pocl (make && make install)
@@ -8,9 +8,9 @@ Steps for autotools tests:
   5. Build and run your favourite OpenCL application with pocl.
   6. If any issues (especially regressions) are found. Create Github issues of them and link them to the 'notes' entry of the test log.
 
-Steps for cmake tests:
+Steps for testing with cmake:
   1. Git checkout the release_0_11 branch from github
-  2. `mkdir build; cd build; cmake .. ` optionally, `cmake -DWITH_LLVM_CONFIG=<path-to-llvm-confi>`
+  2. `mkdir build; cd build; cmake .. ` optionally, `cmake -DWITH_LLVM_CONFIG=<path-to-llvm-config>`
   3. `make -j<jobs>; sudo make install `
   4. `ctest -j<jobs>` to run the tests in parallel
   5. & 6. same as above
@@ -19,28 +19,30 @@ Add your results to the test log or send them to a pocl developer who can edit t
 
 ## 0.11 release candidate 1
 
-| date     | tester  | platform                |LLVM version | pocl built with |   notes                 |   
 
 
 
-User | OS | System | LLVM version | autoconf | cmake  
---- | --- | ------ | ------------ | -------- | -----  
-mogu | Mac OS X 10.8 | Core2Duo | 3.4 macports | Y | N 
-mogu | Mac OS X 10.8 | Core2Duo | 3.5 macports | N | Y
-mogu | Mac OS X 10.8 | Core2Duo | 3.6svn macports | N | Y 
-mogu | PC BSD 10.1 | AMD FX | 3.4 ports | Y | Y 
-mogu | PC BSD 10.1 | AMD FX | 3.5 ports | Y | Y 
-mogu | PC BSD 10.1 | AMD FX | 3.6git compiled | N | Y 
-mogu | Debian Sid | AMD FX | 3.4.2 compiled | Y | Y 
-mogu | Debian Sid | AMD FX | 3.5.0 compiled | Y | Y 
-mogu | Debian Sid | AMD FX | 3.6git compiled | Y | Y 
-mogu | Xubuntu 14.04 | AMD FX | 3.4ubuntu | Y | Y 
-mogu | Xubuntu 14.04 | AMD FX | 3.5ubuntu | N(*1) | N(*1)
-mogu | Windows 7 | Core2Duo | 3.6git compiled | N(*2) | N(*3)
+
+date | tester | OS | System | LLVM version | pocl built with | autoconf results | cmake results | notes
+--- | --- | --- | ------ | ------------ | ----------------- | ----------------- | ------------ | ------
+Feb 4 2015 | mogu | Windows 7 | Core2Duo | 3.6git compiled | clang 3.6git compiled | N(*1) | N(*2) | 
+Feb 5 2015 | mogu | Mac OS X 10.8 | Core2Duo | 3.4 macports | apple clang | Y | N(*3) | 
+Feb 5 2015 | mogu | Mac OS X 10.8 | Core2Duo | 3.5 macports | apple clang | N(*3) | Y | 
+Feb 5 2015 | mogu | Mac OS X 10.8 | Core2Duo | 3.6svn macports | apple clang | N(*3) | Y | 
+Feb 5 2015 | mogu | PC BSD 10.1 | AMD FX | 3.4 ports | pc-bsd clang | Y | Y | 
+Feb 5 2015 | mogu | PC BSD 10.1 | AMD FX | 3.5 ports | pc-bsd clang | Y | Y | 
+Feb 5 2015 | mogu | PC BSD 10.1 | AMD FX | 3.6git compiled | pc-bsd clang | N(*4) | Y | 
+Feb 5 2015 | mogu | Xubuntu 14.04 | AMD FX | 3.4ubuntu | gcc 4.8.2 | Y | Y | 
+Feb 5 2015 | mogu | Xubuntu 14.04 | AMD FX | 3.5ubuntu | gcc 4.8.2 | N(*5) | N(*5) | 
+Feb 6 2015 | mogu | Debian Sid | AMD FX | 3.4.2 compiled | gcc 4.9.2 | Y | Y | 
+Feb 6 2015 | mogu | Debian Sid | AMD FX | 3.5.0 compiled | gcc 4.9.2 | Y | Y | 
+Feb 6 2015 | mogu | Debian Sid | AMD FX | 3.6git compiled | gcc 4.9.2 | Y | Y | 
 
 Y: Works (a few (<5) tests may fail)
-N: Fails to compile or very few tests work (<50%)
+N: Fails to compile or very few tests work
 
-1: Ubuntu's LLVM 3.5 is really 3.4 + some svn. Against actual 3.5 its missing files, which messes up pocl.
-2: autotools on windows is totally untested (probably requires mingw setup & stuff)
-3: cmake on windows compiles but tests fail to run (on my machine)
+1. autotools on windows is totally untested (probably requires mingw setup & stuff)
+2. cmake on windows compiles but tests fail to run (on my machine)
+3. On Mac OS X, certain combinations fail due to libc++ linkage issues
+4. >40 tests fail, unknown reason
+5. Ubuntu's LLVM 3.5 is really 3.4 + some svn. Against actual 3.5 its missing files, which messes up pocl.
