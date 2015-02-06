@@ -1,6 +1,6 @@
 # POCL 0.11 Release
 
-[0.11 Test results]
+[Release testing of pocl 0.11]
 
 # Feature Ideas and Plans
 
