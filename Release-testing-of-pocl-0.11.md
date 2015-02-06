@@ -17,7 +17,7 @@ Steps for testing with cmake:
 
 Add your results to the test log or send them to a pocl developer who can edit this ([check here how](http://portablecl.org/discussion.html))
 
-## 0.11 release candidate 1
+## 0.11 release candidate 1 ( [git commit 2cfc39a06..](https://github.com/pocl/pocl/commit/2cfc39a0669a2c83164dd1243dda61ffed4a42bb) )
 
 
 
