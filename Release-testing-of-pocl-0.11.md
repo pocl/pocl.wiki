@@ -38,9 +38,12 @@ Feb 6 2015 | mogu | Debian Sid | AMD FX | 3.4.2 compiled | gcc 4.9.2 | Y | Y |
 Feb 6 2015 | mogu | Debian Sid | AMD FX | 3.5.0 compiled | gcc 4.9.2 | Y | Y | 
 Feb 6 2015 | mogu | Debian Sid | AMD FX | 3.6git compiled | gcc 4.9.2 | Y | Y | 
 Feb 6 2015 | pekka | Debian 7 | Core2Duo | 3.6 compiled | gcc 4.7.2 | Y | | source&build dir tested
+
 Y: Works (a few (<5) tests may fail)
+
 N: Fails to compile or very few tests work
 
+##### Known issues
 1. autotools on windows is totally untested (probably requires mingw setup & stuff)
 2. cmake on windows compiles but tests fail to run (on my machine)
 3. On Mac OS X, certain combinations fail due to libc++ linkage issues
