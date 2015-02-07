@@ -36,9 +36,9 @@ Feb 5 2015 | mogu | Xubuntu 14.04 | AMD FX | 3.4ubuntu | gcc 4.8.2 | Y | Y |
 Feb 5 2015 | mogu | Xubuntu 14.04 | AMD FX | 3.5ubuntu | gcc 4.8.2 | N(*5) | N(*5) | 
 Feb 6 2015 | mogu | Debian Sid | AMD FX | 3.4.2 compiled | gcc 4.9.2 | Y | Y | 
 Feb 6 2015 | mogu | Debian Sid | AMD FX | 3.5.0 compiled | gcc 4.9.2 | Y | Y | 
-Feb 6 2015 | mogu | Debian Sid | AMD FX | 3.6git compiled | gcc 4.9.2 | Y | Y | 
+Feb 6 2015 | mogu | Debian Sid | AMD FX | 3.6git compiled | gcc 4.9.2 | Y | Y |
 Feb 6 2015 | pekka | Debian 7 | Core2Duo | 3.6 compiled | gcc 4.7.2 | Y | | source&build dir tested
-
+Feb 7 2015 | kalle | Ubuntu 14.04 | Cortex-A9 | 3.5 compiled | 4.8.2 | Y | N(*6) | |
 Y: Works (a few (<5) tests may fail)
 
 N: Fails to compile or very few tests work
@@ -49,3 +49,4 @@ N: Fails to compile or very few tests work
 3. On Mac OS X, certain combinations fail due to libc++ linkage issues
 4. >40 tests fail, unknown reason
 5. Ubuntu's LLVM 3.5 is really 3.4 + some svn. Against actual 3.5 its missing files, which messes up pocl.
+6. CMake files missing from tarball 
