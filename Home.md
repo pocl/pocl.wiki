@@ -4,9 +4,9 @@
 
 # Feature Ideas and Plans
 
-[Install-time detection of target features](/pocl/pocl/wiki/Install-time-or-run-time-built-kernel-builtin-libraries)
-[Proper binary format](Proper-Binary-Format)
-[Kernel compiler cache maintenance script](Kernel-Compiler-Cache-Maintenance-Script)
+* [Install-time detection of target features](/pocl/pocl/wiki/Install-time-or-run-time-built-kernel-builtin-libraries)
+* [Proper binary format](Proper-Binary-Format)
+* [Kernel compiler cache maintenance script](Kernel-Compiler-Cache-Maintenance-Script)
 
 # Release Process
 
