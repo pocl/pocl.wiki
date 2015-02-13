@@ -40,6 +40,8 @@ Feb 6 2015 | mogu | Debian Sid | AMD FX | 3.6git compiled | gcc 4.9.2 | Y | Y |
 Feb 6 2015 | pekka | Debian 7 | Core2Duo | 3.6 compiled | gcc 4.7.2 | Y | | source&build dir tested
 Feb 7 2015 | kalle | Ubuntu 14.04 | Cortex-A9 (+NEON) | 3.5 compiled | 4.8.2 | Y | N(*6) | |
 Feb 9 2015 | kalle | Ubuntu 14.04 | Cortex-A9 (+NEON) | 3.6rc2 | 4.8.2 | Y | N(*6) | |
+Feb 13 2015 | roox | OpenSUSE 13.2 | Intel i7-3770 | 3.5.0 | clang 3.5.0 | Y | Y | cmake-build: pocl-standalone got installed with the wrong permissions -> 0644 instead of 0755
+
 Y: Works (a few (<5) tests may fail)
 
 N: Fails to compile or very few tests work
