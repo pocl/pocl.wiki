@@ -9,18 +9,15 @@ Steps for testing with autotools:
   6. If any issues (especially regressions) are found. Create Github issues of them and link them to the 'notes' entry of the test log.
 
 Steps for testing with cmake:
-  1. Git checkout the release_0_11 branch from github
+  1. same as autotools
   2. `mkdir build; cd build; cmake .. ` optionally, `cmake -DWITH_LLVM_CONFIG=<path-to-llvm-config>`
   3. `make -j<jobs>; sudo make install `
   4. `ctest -j<jobs>` to run the tests in parallel
-  5. & 6. same as above
+  5. & 6. same as autotools
 
 Add your results to the test log below, or notice pocl developers (via pocl-devel mailing list, or #pocl IRC channel)
 
 ## 0.11 release candidate 1 ( [git commit 2cfc39a06..](https://github.com/pocl/pocl/commit/2cfc39a0669a2c83164dd1243dda61ffed4a42bb) )
-
-
-
 
 
 date | tester | OS | System | LLVM version | pocl built with | autoconf results | cmake results | notes
@@ -53,3 +50,10 @@ N: Fails to compile or very few tests work
 4. >40 tests fail, unknown reason
 5. Ubuntu's LLVM 3.5 is really 3.4 + some svn. Against actual 3.5 its missing files, which messes up pocl.
 6. CMake files missing from tarball 
+
+
+## 0.11 release candidate 2 ( [git commit ..](https://github.com/pocl/pocl/commit/) )
+- difference: added CMake files to autotools dist
+
+date | tester | OS | System | LLVM version | pocl built with | autoconf results | cmake results | notes
+--- | --- | --- | ------ | ------------ | ----------------- | ----------------- | ------------ | ------
