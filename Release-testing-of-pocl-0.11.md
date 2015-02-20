@@ -58,3 +58,4 @@ N: Fails to compile or very few tests work
 date | tester | OS | System | LLVM version | pocl built with | autoconf results | cmake results | notes
 --- | --- | --- | ------ | ------------ | ----------------- | ----------------- | ------------ | ------
 Feb 17 2015 | eschnett | Mac OS X 10.10 | Core i7 | 3.5.1 | self-built clang 3.5.1 | Y | n/a | 
+Feb 20 2015 | pekka | Debian 7 | Core2Duo | 3.5svn compiled | gcc 4.7.2 | Y | | source&build dir tested
