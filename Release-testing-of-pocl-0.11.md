@@ -1,5 +1,7 @@
 # Release testing of pocl 0.11
 
+Current blockers: https://github.com/pocl/pocl/milestones/0.11
+
 Steps for testing with autotools:
   1. Download the latest release candidate tar ball from [downloads](http://portablecl.org/downloads/) and unpack it.
   2. Configure pocl (from **source** directory or a separate **build** directory). Use --prefix to point to the desired installation directory.
