@@ -40,7 +40,7 @@ Feb 6 2015 | pekka | Debian 7 | Core2Duo | 3.6 compiled | gcc 4.7.2 | Y | | sour
 Feb 7 2015 | kalle | Ubuntu 14.04 | Cortex-A9 (+NEON) | 3.5 compiled | 4.8.2 | Y | N(*6) | |
 Feb 9 2015 | kalle | Ubuntu 14.04 | Cortex-A9 (+NEON) | 3.6rc2 | 4.8.2 | Y | N(*6) | |
 Feb 13 2015 | roox | OpenSUSE 13.2 | Intel i7-3770 | 3.5.0 | clang 3.5.0 | Y | Y | cmake-build: pocl-standalone got installed with the wrong permissions -> 0644 instead of 0755
-
+Feb 28 2015 | kalle | Ubuntu 14.04 | Cortex-A9 (+NEON) | 3.6 | 4.8.2 | Y | Y (*7) | pocl-0.11rc2 |
 Y: Works (a few (<5) tests may fail)
 
 N: Fails to compile or very few tests work
@@ -52,7 +52,7 @@ N: Fails to compile or very few tests work
 4. >40 tests fail, unknown reason
 5. Ubuntu's LLVM 3.5 is really 3.4 + some svn. Against actual 3.5 its missing files, which messes up pocl.
 6. CMake files missing from tarball 
-
+7. vector kernel args which is skipped with autotools build, fails with cmake
 
 ## 0.11 release candidate 2 ( [git commit 8abd85afc959..](https://github.com/pocl/pocl/commit/8abd85afc9594ab1be483cf13613a98ea35fd2a8) )
 - difference: added CMake files to autotools dist
