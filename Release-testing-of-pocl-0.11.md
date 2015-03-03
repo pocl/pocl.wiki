@@ -62,3 +62,6 @@ date | tester | OS | System | LLVM version | pocl built with | autoconf results 
 Feb 17 2015 | eschnett | Mac OS X 10.10 | Core i7 | 3.5.1 | self-built clang 3.5.1 | Y | n/a | 
 Feb 20 2015 | pekka | Debian 7 | Core2Duo | 3.5svn compiled | gcc 4.7.2 | Y | | source&build dir tested
 Feb 22 2015 | pekka | Ubuntu 12.04 | Pentium 4 | 3.4 | gcc 4.6.3 | Y | | build dir
+Mar 3 2015 | dsandersimgtec | Debian 8 (mips) | Octeon II | 3.6.0 | gcc 4.9.1 | n/a | N (*1) | Required small cmake patches. Source is [7cb4242](https://github.com/pocl/pocl/commit/7cb4242f6a42b02fdc56f264af97e4c829f00417)
+
+1. clang for Mips has an issue with the alignment of vectors. Vectors require 16-byte alignment but the stack is 8-byte aligned and dynamic stack realignment has not been implemented yet. Only a few tests fail, but many that pass are passing by luck.
