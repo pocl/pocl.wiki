@@ -72,3 +72,4 @@ Mar 3 2015 | dsandersimgtec | Debian 8 (mips) | Octeon II | 3.6.0 | gcc 4.9.1 | 
 date | tester | OS | System | LLVM version | pocl built with | autoconf results | cmake results | notes
 --- | --- | --- | ------ | ------------ | ----------------- | ----------------- | ------------ | ------
 March 11 2015 | pekka | Ubuntu 14.04 | Core i5 | 3.6 compiled | gcc 4.7.2 | Y | | build dir tested
+March 11 2015 | pekka | Ubuntu 14.04 | AMD A10-7859K | 3.5 compiled | gcc 4.8.2 | Y | | source dir tested + clinfo
