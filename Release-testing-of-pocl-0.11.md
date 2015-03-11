@@ -85,3 +85,5 @@ March 11 2015 | mogu | Debian Sid | AMD FX | 3.3 compiled | gcc 4.9.2 | N/A | Y 
 March 11 2015 | mogu | Debian Sid | AMD FX | 3.4.2 compiled | gcc 4.9.2 | N/A | Y | autotools untested
 March 11 2015 | mogu | Debian Sid | AMD FX | 3.5.2 compiled | gcc 4.9.2 | N/A | Y |
 March 11 2015 | mogu | Debian Sid | AMD FX | 3.6git compiled | gcc 4.9.2 | N/A | Y |
+March 11 2015 | mogu | Xubuntu 14.04 | AMD FX | 3.4ubuntu | gcc 4.8.2 | Y | Y | 
+March 11 2015 | mogu | Xubuntu 14.04 | AMD FX | 3.5ubuntu | gcc 4.8.2 | Y | Y | after Xubuntu updated llvm from 3.5~svn201651-1ubuntu1 to 3.5-4ubuntu2~trusty2, it works
