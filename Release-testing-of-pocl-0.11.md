@@ -73,4 +73,4 @@ date | tester | OS | System | LLVM version | pocl built with | autoconf results 
 --- | --- | --- | ------ | ------------ | ----------------- | ----------------- | ------------ | ------
 March 11 2015 | pekka | Ubuntu 14.04 | Core i5 | 3.6 compiled | gcc 4.7.2 | Y | | build dir tested
 March 11 2015 | pekka | Ubuntu 14.04 | AMD A10-7859K | 3.5 compiled | gcc 4.8.2 | Y | | source dir tested + clinfo
-March 11 2015 | kalle | Ubuntu 14.04 | ARM CortexA9 | 3.6 compiled | gcc 4.7.2 |  | Y | build dir tested
+March 11 2015 | kalle | Ubuntu 14.04 | ARM CortexA9 | 3.6 compiled | gcc 4.8.2 |  | Y | build dir tested
