@@ -67,7 +67,7 @@ Mar 3 2015 | dsandersimgtec | Debian 8 (mips) | Octeon II | 3.6.0 | gcc 4.9.1 | 
 1. clang for Mips has an issue with the alignment of vectors. Vectors require 16-byte alignment but the stack is 8-byte aligned and dynamic stack realignment has not been implemented yet. Only a few tests fail, but many that pass are passing by luck.
 
 ## 0.11 release candidate 3
-- difference: several small fixes
+- difference: several small fixes, LLVM 3.3/3.2 support fixed to work again
 
 date | tester | OS | System | LLVM version | pocl built with | autoconf results | cmake results | notes
 --- | --- | --- | ------ | ------------ | ----------------- | ----------------- | ------------ | ------
@@ -75,3 +75,13 @@ March 11 2015 | pekka | Ubuntu 14.04 | Core i5 | 3.6 compiled | gcc 4.7.2 | Y | 
 March 11 2015 | pekka | Ubuntu 14.04 | AMD A10-7859K | 3.5 compiled | gcc 4.8.2 | Y | | source dir tested + clinfo
 March 11 2015 | kalle | Ubuntu 14.04 | ARM CortexA9 | 3.6 compiled | gcc 4.8.2 | Y | Y | build dir tested
 March 11 2015 | kalle | Debian wheezy | AMD FX | 3.2 compiled | gcc 4.7.2 | Y | | build dir tested
+March 11 2015 | mogu | Mac OS X 10.8 | Core2Duo | 3.4 macports | apple clang | N(*3) | N(*3) |
+March 11 2015 | mogu | Mac OS X 10.8 | Core2Duo | 3.5 macports | apple clang | N(*3) | Y |
+March 11 2015 | mogu | Mac OS X 10.8 | Core2Duo | 3.6svn macports | apple clang | N(*3) | Y |
+March 11 2015 | mogu | PC BSD 10.1 | AMD FX | 3.4 ports | pc-bsd clang | Y | Y |
+March 11 2015 | mogu | PC BSD 10.1 | AMD FX | 3.5 ports | pc-bsd clang | Y | Y |
+March 11 2015 | mogu | PC BSD 10.1 | AMD FX | 3.6git compiled | pc-bsd clang | Y | Y |
+March 11 2015 | mogu | Debian Sid | AMD FX | 3.3 compiled | gcc 4.9.2 | N/A | Y |
+March 11 2015 | mogu | Debian Sid | AMD FX | 3.4.2 compiled | gcc 4.9.2 | N/A | Y | autotools untested
+March 11 2015 | mogu | Debian Sid | AMD FX | 3.5.2 compiled | gcc 4.9.2 | N/A | Y |
+March 11 2015 | mogu | Debian Sid | AMD FX | 3.6git compiled | gcc 4.9.2 | N/A | Y |
