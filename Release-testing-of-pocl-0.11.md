@@ -65,3 +65,10 @@ Feb 22 2015 | pekka | Ubuntu 12.04 | Pentium 4 | 3.4 | gcc 4.6.3 | Y | | build d
 Mar 3 2015 | dsandersimgtec | Debian 8 (mips) | Octeon II | 3.6.0 | gcc 4.9.1 | n/a | N (*1) | Required small cmake patches. Source is [7cb4242](https://github.com/pocl/pocl/commit/7cb4242f6a42b02fdc56f264af97e4c829f00417)
 
 1. clang for Mips has an issue with the alignment of vectors. Vectors require 16-byte alignment but the stack is 8-byte aligned and dynamic stack realignment has not been implemented yet. Only a few tests fail, but many that pass are passing by luck.
+
+## 0.11 release candidate 2 ( [git commit 8abd85afc959..](https://github.com/pocl/pocl/commit/8abd85afc9594ab1be483cf13613a98ea35fd2a8) )
+- difference: added CMake files to autotools dist
+
+date | tester | OS | System | LLVM version | pocl built with | autoconf results | cmake results | notes
+--- | --- | --- | ------ | ------------ | ----------------- | ----------------- | ------------ | ------
+March 11 2015 | pekka | Ubuntu 14.04 | Core i5 | 3.6 compiled | gcc 4.7.2 | Y | | build dir tested
