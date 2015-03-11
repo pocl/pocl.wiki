@@ -66,8 +66,8 @@ Mar 3 2015 | dsandersimgtec | Debian 8 (mips) | Octeon II | 3.6.0 | gcc 4.9.1 | 
 
 1. clang for Mips has an issue with the alignment of vectors. Vectors require 16-byte alignment but the stack is 8-byte aligned and dynamic stack realignment has not been implemented yet. Only a few tests fail, but many that pass are passing by luck.
 
-## 0.11 release candidate 2 ( [git commit 8abd85afc959..](https://github.com/pocl/pocl/commit/8abd85afc9594ab1be483cf13613a98ea35fd2a8) )
-- difference: added CMake files to autotools dist
+## 0.11 release candidate 3
+- difference: several small fixes
 
 date | tester | OS | System | LLVM version | pocl built with | autoconf results | cmake results | notes
 --- | --- | --- | ------ | ------------ | ----------------- | ----------------- | ------------ | ------
