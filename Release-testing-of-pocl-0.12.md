@@ -3,7 +3,7 @@
 Current blockers: https://github.com/pocl/pocl/milestones/0.12
 
 Steps for testing with autotools:
-  1. Download the latest release candidate tar ball from [downloads](http://portablecl.org/downloads/) and unpack it.
+  1. Download the latest release candidate tar ball from [downloads](https://sourceforge.net/projects/pocl/files/) and unpack it.
   2. Configure pocl (from **source** directory or a separate **build** directory). Use --prefix to point to the desired installation directory.
   3. Build and install pocl (make && make install)
   4. Run the test suite (make check)
