@@ -19,9 +19,8 @@ Steps for testing with cmake:
 
 Add your results to the test log below, or notice pocl developers (via pocl-devel mailing list, or #pocl IRC channel)
 
-Note: Building pocl with HSA support is a bit more complicated, see pocl's docs
+Note: Building pocl with HSA support is a bit more complicated, see [here](http://portablecl.org/docs/html/hsa.html)
 
-TODO update this
 ## 0.12 release candidate 1 ( [git commit ef7e7f810498..](https://github.com/pocl/pocl/commit/ef7e7f810498b5c56997c4543eb05733392c9a99) )
 
 
