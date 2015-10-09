@@ -1,3 +1,7 @@
+# POCL 0.12 Release
+
+[Release testing of pocl 0.12](Release testing of pocl 0.12)
+
 # POCL 0.11 Release
 
 [Release testing of pocl 0.11](Release testing of pocl 0.11)
