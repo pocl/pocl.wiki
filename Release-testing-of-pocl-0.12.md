@@ -22,9 +22,9 @@ Add your results to the test log below, or notice pocl developers (via pocl-deve
 Note: Building pocl with HSA support is a bit more complicated, see pocl's docs
 
 TODO update this
-## 0.11 release candidate 1 ( [git commit 2cfc39a06..](https://github.com/pocl/pocl/commit/2cfc39a0669a2c83164dd1243dda61ffed4a42bb) )
+## 0.12 release candidate 1 ( [git commit ef7e7f810498..](https://github.com/pocl/pocl/commit/ef7e7f810498b5c56997c4543eb05733392c9a99) )
 
 
 date | tester | OS | System | LLVM version | pocl built with | autoconf results | cmake results | notes
 --- | --- | --- | ------ | ------------ | ----------------- | ----------------- | ------------ | ------
-Feb 4 2015 | mogu | Windows 7 | Core2Duo | 3.6git compiled | clang 3.6git compiled | N(*1) | N(*2) | 
+Oct 09 2015 | mogu | Archlinux | AMD A10-7800 | 3.7+HSAIL | gcc 5.2.0 | x | x |
