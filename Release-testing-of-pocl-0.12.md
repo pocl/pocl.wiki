@@ -27,3 +27,8 @@ Note: Building pocl with HSA support is a bit more complicated, see [here](http:
 date | tester | OS | System | LLVM version | pocl built with | autoconf results | cmake results | notes
 --- | --- | --- | ------ | ------------ | ----------------- | ----------------- | ------------ | ------
 Oct 09 2015 | mogu | Archlinux | AMD A10-7800 | 3.7+HSAIL | gcc 5.2.0 | x | x |
+Oct 14 2015 | dsandersimgtec | Debian Jessie (mipsel) | Creator CI20 | patched 3.7.0(*1) | patched clang 3.7.0(*1) | x | N | New target for this release. One known and one unexpected failure.
+
+##### Known Issues
+
+1. The patched clang is 3.7.0 with two MIPS-specific OpenCL bugs fixed. These fixes will be properly released in LLVM 3.7.1
