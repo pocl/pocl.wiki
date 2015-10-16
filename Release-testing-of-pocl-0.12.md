@@ -28,7 +28,7 @@ date | tester | OS | System | LLVM version | pocl built with | autoconf results 
 --- | --- | --- | ------ | ------------ | ----------------- | ----------------- | ------------ | ------
 Oct 09 2015 | mogu | Archlinux | AMD A10-7800 | 3.7+HSAIL | gcc 5.2.0 | x | x |
 Oct 14 2015 | dsandersimgtec | Debian Jessie (mipsel) | Creator CI20 | patched 3.7.0(*1) | patched clang 3.7.0(*1) | x | N | New target for this release. One known and one unexpected failure.
-
+Oct 15 2015 | sprock | FreeBSD 10.2 | Dell x86_64 | clang 3.7.0 | Y | N | Test 92 fails
 ##### Known Issues
 
 1. The patched clang is 3.7.0 with two MIPS-specific OpenCL bugs fixed. These fixes will be properly released in LLVM 3.7.1
