@@ -44,7 +44,7 @@ Oct 20 2015 | mogu | Debian 8 | Core2duo | 3.5.2 | gcc 4.9.2 | - | Y (*1) |
 Oct 20 2015 | mogu | Debian 8 | Core2duo | 3.7+HSAIL | clang 3.7 | - | Y (*1) | HSA untested
 Oct 20 2015 | mogu | Debian 8 | Core2duo | 3.6.2 | clang 3.6.2 | - | Y (*1) |
 Oct 20 2015 | mogu | Debian 8 | Core2duo | 3.5.2 | clang 3.5.2 | - | Y (*1) |
-Oct 21 2015 | Pekka | Ubuntu 14.04 LTS | AMD Kaveri | 3.7+HSAIL | gcc 4.8.4 | Y (src tree) | - | HSA tested
-Oct 21 2015 | Pekka | Ubuntu 14.04 LTS | AMD Kaveri | 3.7 | gcc 4.8.4 | Y (src tree) | - | TCE tested
+Oct 21 2015 | Pekka | KUbuntu 14.04 | AMD Kaveri | 3.7+HSAIL | gcc 4.8.4 | Y (src tree) | - | HSA tested
+Oct 21 2015 | Pekka | KUbuntu 14.04 | AMD Kaveri | 3.7 | gcc 4.8.4 | Y (src tree) | - | TCE tested
 
 1. the clSubDevices test fails due to a bug in the test.
