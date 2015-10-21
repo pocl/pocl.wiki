@@ -32,3 +32,17 @@ Oct 15 2015 | sprock | FreeBSD 10.2 | Dell x86_64 | 3.7.0 | clang 3.7.0 | Y | N 
 ##### Known Issues
 
 1. The patched clang is 3.7.0 with two MIPS-specific OpenCL bugs fixed. These fixes will be properly released in LLVM 3.7.1
+
+
+## 0.12 release candidate 2 ( [git commit cfd82c4..](https://github.com/pocl/pocl/commit/cfd82c4a356c3d95a604f1e472a4ffddc325180a) )
+
+date | tester | OS | System | LLVM version | pocl built with | autoconf results | cmake results | notes
+--- | --- | --- | ------ | ------------ | ----------------- | ----------------- | ------------ | ------
+Oct 20 2015 | mogu | Debian 8 | Core2duo | 3.7+HSAIL | gcc 4.9.2 | Y (*1) | Y (*1) | HSA untested
+Oct 20 2015 | mogu | Debian 8 | Core2duo | 3.6.2 | gcc 4.9.2 | - | Y (*1) |
+Oct 20 2015 | mogu | Debian 8 | Core2duo | 3.5.2 | gcc 4.9.2 | - | Y (*1) |
+Oct 20 2015 | mogu | Debian 8 | Core2duo | 3.7+HSAIL | clang 3.7 | - | Y (*1) | HSA untested
+Oct 20 2015 | mogu | Debian 8 | Core2duo | 3.6.2 | clang 3.6.2 | - | Y (*1) |
+Oct 20 2015 | mogu | Debian 8 | Core2duo | 3.5.2 | clang 3.5.2 | - | Y (*1) |
+
+1. the clSubDevices test fails due to a bug in the test.
