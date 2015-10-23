@@ -51,6 +51,7 @@ Oct 21 2015 | Pekka | Ubuntu 14.04 | ARM big.LITTLE | 3.6 | gcc 4.8.4 | Y (build
 Oct 23 2015 | Kalle | Ubuntu 14.04 | ARM CortexA9 | 3.7 | clang 3.7 | Y (src tree) | - | -
 Oct 23 2015 | mogu | Ubuntu 14.04 | ODROID XU3 | 3.7 | clang 3.7 | - | Y |
 Oct 23 2015 | mogu | Mac OS X 10.8 | Core2 | 3.7macports | apple compiler | - | Y(*2) |
+Oct 23 2015 | mogu | PC-BSD 10.2 | Core2 | clang37 | default | - | Y |
 
 
 1. the clSubDevices test fails due to a bug in the test.
