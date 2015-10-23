@@ -49,4 +49,5 @@ Oct 21 2015 | Pekka | KUbuntu 14.04 | Kaveri | 3.7 | gcc 4.8.4 | Y (src tree) | 
 Oct 21 2015 | Pekka | KUbuntu 14.04 | Core i5 | 3.7 | gcc 4.8.4 | Y (build tree) | - | 
 Oct 21 2015 | Pekka | Ubuntu 14.04 | ARM big.LITTLE | 3.6 | gcc 4.8.4 | Y (build tree) | - | Odroid XU3
 Oct 23 2015 | Kalle | Ubuntu 14.04 | ARM CortexA9 | 3.7 | clang 3.7 | Y (src tree) | - | -
+Oct 23 2015 | mogu | Ubuntu 14.04 | ODROID XU3 | 3.7 | clang 3.7 | - | Y |
 1. the clSubDevices test fails due to a bug in the test.
