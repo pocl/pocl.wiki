@@ -52,7 +52,7 @@ Oct 23 2015 | Kalle | Ubuntu 14.04 | ARM CortexA9 | 3.7 | clang 3.7 | Y (src tr
 Oct 23 2015 | mogu | Ubuntu 14.04 | ODROID XU3 | 3.7 | clang 3.7 | - | Y |
 Oct 23 2015 | mogu | Mac OS X 10.8 | Core2 | 3.7macports | apple compiler | - | Y(*2) |
 Oct 23 2015 | mogu | PC-BSD 10.2 | Core2 | clang37 | default | - | Y |
-Oct 24 2015 | dsandersimgtec | Debian Jessie (mipsel) | Creator CI20 | patched 3.7.0(*3) | patched clang 3.7.0(*3) | x | Y(*4) | New target for this release. One known failure.
+Oct 24 2015 | dsandersimgtec | Debian Jessie (mipsel) | Creator CI20 | patched 3.7.0(*3) | patched clang 3.7.0(*3) | - | Y(*4) | New target for this release. One known failure.
 
 
 1. the clSubDevices test fails due to a bug in the test.
