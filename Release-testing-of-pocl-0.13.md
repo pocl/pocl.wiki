@@ -1,0 +1,38 @@
+# Release testing of pocl 0.13
+
+Current blockers: https://github.com/pocl/pocl/milestones/0.13
+
+Detailed build instructions (with interesting build options) [are here](https://github.com/pocl/pocl/tree/master/doc/sphinx/source/install.rst)
+
+Note: Building pocl with HSA support is a bit more complicated, see [here](https://github.com/pocl/pocl/tree/master/doc/sphinx/source/hsa.rst)
+
+Short build & install guide:
+
+Steps for testing with autotools:
+  1. Download the latest release candidate tar ball from [downloads](https://sourceforge.net/projects/pocl/files/) and unpack it.
+  2. Configure pocl (from **source** directory or a separate **build** directory). Use --prefix to point to the desired installation directory.
+  3. Build and install pocl (make && make install)
+  4. Run the test suite (make check)
+  5. Build and run your favourite OpenCL application with pocl.
+  6. If any issues (especially regressions) are found. Create Github issues of them and link them to the 'notes' entry of the test log.
+
+Steps for testing with cmake:
+  1. same as autotools
+  2. `mkdir build; cd build; cmake <OPTIONS> .. `
+  3. `make -j<jobs>; sudo make install `
+  4. `ctest -j<jobs>` to run the tests in parallel
+  5. & 6. same as autotools
+
+Add your results to the test log below, or notice pocl developers (via pocl-devel mailing list, or #pocl IRC channel)
+
+
+
+## 0.13 release candidate 1 ( [git commit f68ffcc9ffa..](https://github.com/pocl/pocl/commit/f68ffcc9ffa48d3463b08b2890f96485a4b49c86) )
+
+
+date | tester | OS | System | LLVM version | pocl built with | autoconf results | cmake results | notes
+--- | --- | --- | ------ | ------------ | ----------------- | ----------------- | ------------ | ------
+2016 Feb 16 | mogu | Archlinux | AMD A10-7800 | 3.7+HSAIL | gcc 5.3.0 | all OK | all OK | *1
+##### Known Issues
+
+1. test_local_structs_array fails in CMake builds, when the LLVM is built with asserts. This is a shortcoming of CMake
