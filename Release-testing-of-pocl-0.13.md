@@ -33,6 +33,18 @@ Add your results to the test log below, or notice pocl developers (via pocl-deve
 date | tester | OS | System | LLVM version | pocl built with | autoconf results | cmake results | notes
 --- | --- | --- | ------ | ------------ | ----------------- | ----------------- | ------------ | ------
 2016 Feb 16 | mogu | Archlinux | AMD A10-7800 | 3.7+HSAIL | gcc 5.3.0 | all OK | all OK | *1
+
+## 0.13 release candidate 2 ( [git commit 88938a165786cbd..](https://github.com/pocl/pocl/commit/88938a165786cbd87853dccd6d4ba03ae4937956) )
+
+date | tester | OS | System | LLVM version | pocl built with | autoconf results | cmake results | notes
+--- | --- | --- | ------ | ------------ | ----------------- | ----------------- | ------------ | ------
+2016 Mar 3 | mogu | Archlinux | AMD A10-7800 | 3.7+HSAIL | gcc 5.3.0 | all OK | all OK | *1
+2016 Mar 3 | mogu | Archlinux | AMD A10-7800 | 3.8.0 rc2 | gcc 5.3.0 | all OK | all OK | *1
+2016 Mar 3 | mogu | Ubuntu 15.04 | AMD A10-7800 | 3.7+HSAIL | gcc 4.9.2 | all OK | all OK | *1
+2016 Mar 3 | mogu | Ubuntu 15.04 | AMD A10-7800 | 3.8 | gcc 4.9.2 | all OK | all OK | *1
+2016 Mar 3 | mogu | Ubuntu 15.04 | AMD A10-7800 | 3.7+TCE | gcc 4.9.2 | all OK | all OK | *1
+
+
 ##### Known Issues
 
 1. test_local_structs_array fails in CMake builds, when the LLVM is built with asserts. This is a shortcoming of CMake
