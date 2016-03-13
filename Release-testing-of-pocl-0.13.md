@@ -43,7 +43,7 @@ date | tester | OS | System | LLVM version | pocl built with | autoconf results 
 2016 Mar 3 | mogu | Ubuntu 15.04 | AMD A10-7800 | 3.7+HSAIL | gcc 4.9.2 | all OK | all OK | *1
 2016 Mar 3 | mogu | Ubuntu 15.04 | AMD A10-7800 | 3.8 | gcc 4.9.2 | all OK | all OK | *1
 2016 Mar 3 | mogu | Ubuntu 15.04 | AMD A10-7800 | 3.7+TCE | gcc 4.9.2 | all OK | all OK | *1
-
+2016 Mar 14 | Pekka | Ubuntu 14.04 | AMD A10-7800 | 3.8+TCE | gcc 4.8.4 | - | - | [#306](/pocl/pocl/issues/306) [#307](/pocl/pocl/issues/307)
 
 ##### Known Issues
 
