@@ -49,6 +49,8 @@ date | tester | OS | System | LLVM version | pocl built with | autoconf results 
 
 date | tester | OS | System | LLVM version | pocl built with | autoconf results | cmake results | notes
 --- | --- | --- | ------ | ------------ | ----------------- | ----------------- | ------------ | ------
+2016 Mar 29 | mogu | Archlinux | AMD A10-7800 | 3.8.0 rc2 + TCE 1.14-pre | gcc 5.3.0 | - | all OK | 6 TCE tests run, 2 expected fails
+2016 Mar 29 | mogu | Archlinux | AMD A10-7800 | 3.8.0 rc2 | gcc 5.3.0 | all OK | - | 
 
 
 ##### Known Issues
