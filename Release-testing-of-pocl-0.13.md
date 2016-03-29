@@ -45,6 +45,12 @@ date | tester | OS | System | LLVM version | pocl built with | autoconf results 
 2016 Mar 3 | mogu | Ubuntu 15.04 | AMD A10-7800 | 3.7+TCE | gcc 4.9.2 | all OK | all OK | *1
 2016 Mar 14 | Pekka | Ubuntu 14.04 | AMD A10-7800 | 3.8+TCE | gcc 4.8.4 | - | - | [#306](/pocl/pocl/issues/306) [#307](/pocl/pocl/issues/307)
 
+## 0.13 release candidate 3 ( [git commit 8441427b0f07ff9..](https://github.com/pocl/pocl/commit/8441427b0f07ff966dcef2aef00fdac419a9633e) )
+
+date | tester | OS | System | LLVM version | pocl built with | autoconf results | cmake results | notes
+--- | --- | --- | ------ | ------------ | ----------------- | ----------------- | ------------ | ------
+
+
 ##### Known Issues
 
-1. test_local_structs_array fails in CMake builds, when the LLVM is built with asserts. This is a shortcoming of CMake
+1. test_local_structs_array fails in CMake builds, when the LLVM is built with asserts. This is a shortcoming of CMake (*this should be solved in RC3*)
