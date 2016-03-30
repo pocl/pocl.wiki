@@ -54,9 +54,10 @@ date | tester | OS | System | LLVM version | pocl built with | autoconf results 
 2016 Mar 29 | mogu | Archlinux | AMD A10-7800 | 3.7       | gcc 5.3.0 | all OK | all OK |
 2016 Mar 29 | mogu | Archlinux | AMD A10-7800 | 3.7 HSA   | gcc 5.3.0 | OK | OK | built only, not run
 2016 Mar 29 | mogu | Ubuntu 15.04 | AMD A10-7800 | 3.7 HSA   | gcc 4.9.2 | all OK | all OK |
-2016 Mar 29 | mogu | Ubuntu 15.04 | AMD A10-7800 | 3.7.0 + TCE 1.13-pre | gcc 4.9.2 |  |  | 
+2016 Mar 29 | mogu | Ubuntu 15.04 | AMD A10-7800 | 3.7.0 + TCE 1.13-pre | gcc 4.9.2 | 1 failure |  | *3
 
 ##### Known Issues
 
 1. test_local_structs_array fails in CMake builds, when the LLVM is built with asserts. This is a shortcoming of CMake (*this should be solved in RC3*)
 2. Fails to build, reason unknown
+3. It has always failed AFAICT, but it's not XFAILed or skipped, for some reason
