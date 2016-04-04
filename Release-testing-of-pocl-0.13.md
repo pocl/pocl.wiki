@@ -33,7 +33,7 @@ Add your results to the test log below, or notice pocl developers (via pocl-deve
 date | tester | OS | System | LLVM version | pocl built with | autoconf results | cmake results | notes
 --- | --- | --- | ------ | ------------ | ----------------- | ----------------- | ------------ | ------
 2016 Feb 16 | mogu | Archlinux | AMD A10-7800 | 3.7+HSAIL | gcc 5.3.0 | all OK | all OK | *1
-
+2016 April 4 | Pekka | Ubuntu 14.04 | AMD A10-7800 | 3.7+HSAIL, 3.8+TCE | gcc 4.8.4 | all OK | mostly OK | [#317](/pocl/pocl/issues/317)
 ## 0.13 release candidate 2 ( [git commit 88938a165786cbd..](https://github.com/pocl/pocl/commit/88938a165786cbd87853dccd6d4ba03ae4937956) )
 
 date | tester | OS | System | LLVM version | pocl built with | autoconf results | cmake results | notes
