@@ -20,13 +20,13 @@ Steps for testing with cmake:
   3. `make -j<jobs>; sudo make install `
   4. `ctest -j<jobs>` to run the tests in parallel
 
-Please add your results to the test log below, or notice pocl developers (via pocl-devel mailing list, or #pocl IRC channel). After enough success reports in a row, we will publish the release.
+Please add your results to the test log below, or notice pocl developers (via pocl-devel mailing list, or #pocl IRC channel). Only after "enough" success reports in a row with no known regressions, we will publish the release.
 
 ## 0.14 release candidate 1
 
-date             | tester | OS           | target(s) | LLVM version | pocl built with   | results      | notes
----              | ---    | ---          | ------    | ------------ | ----------------- | ------------ | ------
-2017 February 20 | Pekka  | Ubuntu 14.04 | Core i5   | 4.0          | gcc 4.8.4         |              | 
+date       | tester | OS           | target(s) | LLVM version | pocl built with   | results      | notes
+---        | ---    | ---          | ------    | ------------ | ----------------- | ------------ | ------
+2017-02-20 | Pekka  | Ubuntu 14.04 | Core i5   | 4.0          | gcc 4.8.4         |              | 
 
 
 ##### Known Issues
