@@ -22,11 +22,11 @@ Steps for testing with cmake:
 
 Please add your results to the test log below, or notice pocl developers (via pocl-devel mailing list, or #pocl IRC channel). After enough success reports in a row, we will publish the release.
 
-## 0.13 release candidate 1
+## 0.14 release candidate 1
 
-date | tester | OS | target(s) | LLVM version | pocl built with | results | notes
----              | --- | --- | ------ | ------------ | ----------------- | ------------ | ------
-2017 February 20 | Pekka | Ubuntu 14.04 | Core i5 | 4.0 | gcc 4.8.4 |  OK | [#317](/pocl/pocl/issues/317)
+date             | tester | OS           | target(s) | LLVM version | pocl built with   | results      | notes
+---              | ---    | ---          | ------    | ------------ | ----------------- | ------------ | ------
+2017 February 20 | Pekka  | Ubuntu 14.04 | Core i5   | 4.0          | gcc 4.8.4         |              | 
 
 
 ##### Known Issues
