@@ -12,7 +12,7 @@ Steps for testing with autotools:
   1. Download the latest release candidate tar ball from [downloads](https://sourceforge.net/projects/pocl/files/) and unpack it.
   2. Build and install pocl according to the instructions below.
   4. Run the test suite (make check)
-  5. Build and run your favourite OpenCL application with pocl.
+  5. Build and run your favourite OpenCL application with pocl. Be sure to test the installed pocl and an app that executes a kernel. This is an easy way to do it: `g++ tests/regression/test_simple_for_with_a_barrier.cpp -Iinclude -L/usr/lib/x86_64-linux-gnu/ /usr/lib/x86_64-linux-gnu/libOpenCL.so.1 -o test -std=c++11 && ./test`
   6. If any issues (especially regressions) are found. Create Github issues of them and link them to the 'notes' entry of the test log.
 
 Steps for testing with cmake:
