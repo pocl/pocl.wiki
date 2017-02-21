@@ -26,7 +26,7 @@ Please add your results to the test log below, or notice pocl developers (via po
 
 date       | tester | OS           | target(s) | LLVM version | pocl built with   | results      | notes
 ---        | ---    | ---          | ------    | ------------ | ----------------- | ------------ | ------
-2017-02-20 | Pekka  | Ubuntu 14.04 | Core i5   | 4.0          | gcc 4.8.4         |              | 
+2017-02-20 | Pekka  | Ubuntu 14.04 | Core i5, AMD Kaveri CPU   | 4.0          | gcc 4.8.4         |  OK | 
 
 
 ##### Known Issues
