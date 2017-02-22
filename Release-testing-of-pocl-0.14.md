@@ -28,7 +28,7 @@ date       | tester | OS           | target(s) | LLVM version | pocl built with 
 ---        | ---    | ---          | ------    | ------------ | ----------------- | ------------ | ------
 2017-02-20 | Pekka  | Ubuntu 14.04 | Core i5, AMD Kaveri CPU   | 4.0          | gcc 4.8.4         |  OK | 
 2017-02-22 | Jianbin  | Kylin |  arm64/FT-1500A   | 3.8          | gcc 6.2         |  99/111 | 
-
+2017-02-22 | James  | CentOS 7.2 | Nehalem, Ivy Bridge, Haswell, Skylake   | 4.0          | gcc 4.8.5         |  OK | 
 
 ##### Known Issues
 
