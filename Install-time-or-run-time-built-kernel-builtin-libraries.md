@@ -31,7 +31,7 @@ Next, pocl could install versions of the bitcode libs to the system-wide search 
 
 # Possible Solution 2: Always Compile Builtins from the Sources
 
-The additional overhead of always building the built-ins from the sources might not be big. This assumes that we can select only the sources required (like the current bitcode linker does) instead of compiling everything always with each kernel. Currently the _kernel.h parsing takes quite a lot of time already and we have the kernel cachce, so this might be the easiest and most robust solution.
+The additional overhead of always building the built-ins from the sources might not be big. This assumes that we can select only the sources required (like the current bitcode linker does) instead of compiling everything always with each kernel. Currently the _kernel.h parsing takes quite a lot of time already and we have the kernel cache, so this might be the easiest and most robust solution.
 
 ## Implementation Notes
 
