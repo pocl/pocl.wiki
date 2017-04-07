@@ -31,8 +31,7 @@ date       | tester | OS           | target(s)        | LLVM version | pocl buil
 2017-04-07 | mogu   | Arch Linux | i5 2520M / Sandy Bridge / AVX1 | 3.8, 3.9, 4.0 | gcc (GCC) 6.3.1 20170306 | OK |
 2017-04-07 | mogu   | Ubuntu 15.04 | AMD Kaveri | 3.7+HSAIL | gcc 4.9.2-10ubuntu13 | OK | 
 2017-04-07 | mogu   | Ubuntu 15.04 | AMD Kaveri | 4.0 | gcc 4.9.2-10ubuntu13 | OK | distro build |
-2017-04-07 | mogu   | Ubuntu 16.04 | ARM64 / ODROID C2 | 4.0 | gcc 5.4.0-6ubuntu1 | 19 of 111 tests FAIL | 
-[Fails mostly the same way](https://pastebin.ubuntu.com/24335279/) |
+2017-04-07 | mogu   | Ubuntu 16.04 | ARM64 / ODROID C2 | 4.0 | gcc 5.4.0-6ubuntu1 | 19 of 111 tests FAIL | [Fails mostly the same way](https://pastebin.ubuntu.com/24335279/) |
 
 
 
