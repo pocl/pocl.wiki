@@ -24,6 +24,8 @@ Please add your results to the test log below, or notice pocl developers (via po
 
 ## 0.14 release candidate 2
 
+**rc2 released as 0.14**
+
 date       | tester | OS           | target(s)        | LLVM version | pocl built with   | results      | notes
 ---        | ---    | ---          | ------           | ------------ | ----------------- | ------------ | ------
 2017-04-05 | Pekka  | Ubuntu 14.04 | AMD Kaveri CPU   | 4.0, 3.8     | gcc 4.8.4         |  OK | tested system-wide install too 
