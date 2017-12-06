@@ -34,6 +34,7 @@ Get the sources [here](https://github.com/pocl/pocl/releases/tag/v1.0-RC1)
 date       | tester | OS           | target(s)        | LLVM version | pocl built with   | results      | notes
 ---        | ---    | ---          | ------           | ------------ | ----------------- | ------------ | ------
 Dec 6      | franz  | ARCH linux   | AMD A10-7800     | LLVM 5.0.1   | gcc 7.2.0         | PASS tier1   |
+Dec 6      | arghdos| RHEL 7       | Intel Xeon E5-4540v2 | 5.0.0git-657c311 | gcc 4.8.5 | PASS tier1 (minus AMD) |
 
 ##### Known Issues
 
