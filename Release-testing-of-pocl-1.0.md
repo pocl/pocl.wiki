@@ -1,0 +1,39 @@
+# Release testing of pocl 1.0
+
+Current blockers: https://github.com/pocl/pocl/milestones/1.0
+
+Detailed build instructions (with interesting build options) [are here](https://github.com/pocl/pocl/tree/master/doc/sphinx/source/install.rst)
+
+Note: Building pocl with HSA support is a bit more complicated, see [here](https://github.com/pocl/pocl/tree/master/doc/sphinx/source/hsa.rst)
+
+CUDA build instructions [here](https://github.com/pocl/pocl/blob/master/doc/sphinx/source/cuda.rst)
+
+Short build & install & test guide:
+
+  * `mkdir build; cd build; cmake <OPTIONS> <pocl-source-dir> `
+  * `make -j<jobs>;`
+  * `ctest -j<jobs> -L internal` to run the pocl tests in parallel
+
+build for more thorough tests (tier1 minus AMDSDK3):
+
+  * `mkdir build; cd build; cmake '-DENABLE_TESTSUITES=piglit;PyOpenCL;conformance' <OPTIONS> <pocl-source-dir> `
+  * `make -j<jobs>`
+  * `make -j<jobs> prepare_examples`
+  * `ctest -j<jobs> -L 'internal|PyOpenCL|piglit|conformance_suite_micro'` to run the tests in parallel
+
+To build the PyOpenCL testsuite, you will need python 3.x + virtualenv + python mako + numpy installed. These tests take about 40 minutes on AMD A10-7800 4C cpu.
+
+Note that only LLVM 4.0 and 5.0 are officially supported by this release (older may work, but any bugs found will be low-priority).
+
+Please add your results to the test log below, or notice pocl developers (via pocl-devel mailing list, or #pocl IRC channel). Only after "enough" success reports in a row with no known regressions, we will publish the release.
+
+## 1.0 release candidate 1
+
+Get the sources [here](https://github.com/pocl/pocl/releases/tag/v1.0-RC1)
+
+date       | tester | OS           | target(s)        | LLVM version | pocl built with   | results      | notes
+---        | ---    | ---          | ------           | ------------ | ----------------- | ------------ | ------
+Dec 6      | franz  | ARCH linux   | AMD A10-7800     | LLVM 5.0.1   | gcc 7.2.0         | PASS tier1   |
+
+##### Known Issues
+
