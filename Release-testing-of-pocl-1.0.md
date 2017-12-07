@@ -35,6 +35,8 @@ date       | tester | OS           | target(s)        | LLVM version | pocl buil
 ---        | ---    | ---          | ------           | ------------ | ----------------- | ------------ | ------
 Dec 6      | franz  | ARCH linux   | AMD A10-7800     | LLVM 5.0.1   | gcc 7.2.0         | PASS tier1   |
 Dec 6      | arghdos| RHEL 7       | Intel Xeon E5-4540v2 | 5.0.0git-657c311 | gcc 4.8.5 | PASS tier1 (minus AMD) |
+Dec 6      | franz  | Ubuntu 16.04 | Core2Quad 8300   | LLVM 4.0     | gcc 5.3.0         | 2 FAILs      | issue #582 + PyOpenCL fails
+Dec 6      | franz  | Ubuntu 16.04 | Core2Quad 8300   | LLVM 5.0     | gcc 5.3.0         | 1 FAILs      | issue #582
 
 ##### Known Issues
 
