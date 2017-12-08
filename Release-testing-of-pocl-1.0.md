@@ -39,6 +39,9 @@ Dec 6      | franz  | Ubuntu 16.04 | Core2Quad 8300   | LLVM 4.0     | gcc 5.4.0
 Dec 6      | franz  | Ubuntu 16.04 | Core2Quad 8300   | LLVM 5.0     | gcc 5.4.0         | tier1(-AMD):1 FAILs      | [#582](https://github.com/pocl/pocl/issues/582)
 Dec 7      | franz  | Debian 9     | AMD FX-8350      | LLVM 4.0     | gcc 6.3.0-18      | tier1: 1 FAIL| PyOpenCL fails
 Dec 7      | franz  | Debian 9     | AMD FX-8350      | LLVM 5.0     | gcc 6.3.0-18      | tier1: PASS   |
+Dec 8      | franz  | Arch         | Intel i5-2520M   | LLVM 4.0     | gcc 7.2.1         | tier1: 1 FAIL | [#582](https://github.com/pocl/pocl/issues/582)
+Dec 8      | franz  | Arch         | Intel i5-2520M   | LLVM 5.0     | gcc 7.2.1         | tier1: 4 FAILs | [#582](https://github.com/pocl/pocl/issues/582) plus 3 relocation errors (possibly screwed up system and/or miscompiled LLVM)
+
 
 ##### Known Issues
 
