@@ -51,5 +51,6 @@ date       | tester | OS           | target(s)        | LLVM version | pocl buil
 
 ##### Known Issues
 
-[#582 undefined symbol: __gnu_f2h_ieee](https://github.com/pocl/pocl/issues/582) - Fixed in RC2
-relocation errors with test_convert_type_X - Fixed in RC2
+* [#582 undefined symbol: __gnu_f2h_ieee](https://github.com/pocl/pocl/issues/582) - Fixed in RC2
+
+* relocation errors with test_convert_type_X - Fixed in RC2
