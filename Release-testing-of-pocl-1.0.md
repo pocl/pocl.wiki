@@ -22,6 +22,8 @@ build for more thorough tests (tier1 minus AMDSDK3):
   * `make -j<jobs>`
   * `make -j<jobs> prepare_examples`
   * `ctest -j<jobs> -L 'internal|PyOpenCL|piglit|conformance_suite_micro'` to run the tests in parallel
+  * `make install`
+  * test your favourite OpenCL app against the installed libpocl.so
 
 To build the PyOpenCL testsuite, you will need python 3.x + virtualenv + python mako + numpy installed. These tests take about 40 minutes on AMD A10-7800 4C cpu.
 
