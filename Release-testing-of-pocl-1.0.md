@@ -40,9 +40,16 @@ Dec 6      | franz  | Ubuntu 16.04 | Core2Quad 8300   | LLVM 5.0     | gcc 5.4.0
 Dec 7      | franz  | Debian 9     | AMD FX-8350      | LLVM 4.0     | gcc 6.3.0-18      | tier1: 1 FAIL| PyOpenCL fails
 Dec 7      | franz  | Debian 9     | AMD FX-8350      | LLVM 5.0     | gcc 6.3.0-18      | tier1: PASS   |
 Dec 8      | franz  | Arch         | Intel i5-2520M   | LLVM 4.0     | gcc 7.2.1         | tier1: 1 FAIL | [#582](https://github.com/pocl/pocl/issues/582)
-Dec 8      | franz  | Arch         | Intel i5-2520M   | LLVM 5.0     | gcc 7.2.1         | tier1: 4 FAILs | [#582](https://github.com/pocl/pocl/issues/582) plus 3 relocation errors (possibly screwed up system and/or miscompiled LLVM)
+Dec 8      | franz  | Arch         | Intel i5-2520M   | LLVM 5.0     | gcc 7.2.1         | tier1: 4 FAILs | [#582](https://github.com/pocl/pocl/issues/582) plus 3 relocation errors
 
+## 1.0 release candidate 2
+
+Get the sources [here](https://github.com/pocl/pocl/releases/tag/v1.0-RC2)
+
+date       | tester | OS           | target(s)        | LLVM version | pocl built with   | results      | notes
+---        | ---    | ---          | ------           | ------------ | ----------------- | ------------ | ------
 
 ##### Known Issues
 
-[#582 undefined symbol: __gnu_f2h_ieee](https://github.com/pocl/pocl/issues/582)
+[#582 undefined symbol: __gnu_f2h_ieee](https://github.com/pocl/pocl/issues/582) - Fixed in RC2
+relocation errors with test_convert_type_X - Fixed in RC2
