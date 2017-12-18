@@ -37,6 +37,15 @@ Get the sources [here](https://github.com/pocl/pocl/releases/tag/v1.0-RC2)
 
 date       | tester | OS           | target(s)        | LLVM version | pocl built with   | results      | notes
 ---        | ---    | ---          | ------           | ------------ | ----------------- | ------------ | ------
+Dec 18     | franz  | ARCH linux   | i7-4770          | LLVM 5.0.1   | gcc 7.2.0         | tier1(-AMD): PASS |
+Dec 18     | franz  | ARCH linux   | AMD A10-7800     | LLVM 5.0.1   | gcc 7.2.1         | PASS tier1   |
+Dec 18     | franz  | ARCH linux   | AMD A10-7800     | LLVM 4.0.0   | gcc 7.2.1         | PASS tier1   |
+Dec 18     | franz  | Debian 9     | AMD FX-8350      | LLVM 4.0     | gcc 6.3.0-18      | tier1(-AMD): PASS   | 
+Dec 18     | franz  | Debian 9     | AMD FX-8350      | LLVM 5.0     | gcc 6.3.0-18      | tier1(-AMD): PASS   |
+Dec 18     | franz  | Ubuntu 16.04 | Core2Quad 8200   | LLVM 4.0     | gcc 5.4.0         | tier1(-AMD): 1 FAIL | PyOpenCL fails
+Dec 18     | franz  | Ubuntu 16.04 | Core2Quad 8200   | LLVM 5.0     | gcc 5.4.0         | tier1(-AMD): PASS |
+Dec 18     | franz  | Arch         | Intel i5-2520M   | LLVM 4.0     | gcc 7.2.1         | tier1(-AMD): PASS | 
+Dec 18     | franz  | Arch         | Intel i5-2520M   | LLVM 5.0     | gcc 7.2.1         | tier1(-AMD): PASS | 
 
 ## 1.0 release candidate 1
 
