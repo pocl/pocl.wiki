@@ -10,9 +10,11 @@ CUDA build instructions [here](https://github.com/pocl/pocl/blob/master/doc/sphi
 
 Short build & install & test guide:
 
-  * `mkdir build; cd build; cmake <OPTIONS> <pocl-source-dir> `
+  * `mkdir build; cd build; cmake <OPTIONS> <pocl-source-dir> -DCMAKE_INSTALL_PREFIX=/YOUR/INST/PREFIX`
   * `make -j<jobs>;`
-  * `ctest -j<jobs> -L internal` to run the pocl tests in parallel
+  * `ctest -j<jobs> -L internal` to run the build tree pocl tests in parallel
+  * `make install`
+  * test your favourite OpenCL app against the installed libpocl.so
 
 build for more thorough tests (tier1 minus AMDSDK3):
 
@@ -26,6 +28,13 @@ To build the PyOpenCL testsuite, you will need python 3.x + virtualenv + python 
 Note that only LLVM 4.0 and 5.0 are officially supported by this release (older may work, but any bugs found will be low-priority).
 
 Please add your results to the test log below, or notice pocl developers (via pocl-devel mailing list, or #pocl IRC channel). Only after "enough" success reports in a row with no known regressions, we will publish the release.
+
+## 1.0 release candidate 2
+
+Get the sources [here](https://github.com/pocl/pocl/releases/tag/v1.0-RC2)
+
+date       | tester | OS           | target(s)        | LLVM version | pocl built with   | results      | notes
+---        | ---    | ---          | ------           | ------------ | ----------------- | ------------ | ------
 
 ## 1.0 release candidate 1
 
@@ -41,13 +50,6 @@ Dec 7      | franz  | Debian 9     | AMD FX-8350      | LLVM 4.0     | gcc 6.3.0
 Dec 7      | franz  | Debian 9     | AMD FX-8350      | LLVM 5.0     | gcc 6.3.0-18      | tier1: PASS   |
 Dec 8      | franz  | Arch         | Intel i5-2520M   | LLVM 4.0     | gcc 7.2.1         | tier1: 1 FAIL | [#582](https://github.com/pocl/pocl/issues/582)
 Dec 8      | franz  | Arch         | Intel i5-2520M   | LLVM 5.0     | gcc 7.2.1         | tier1: 4 FAILs | [#582](https://github.com/pocl/pocl/issues/582) plus 3 relocation errors
-
-## 1.0 release candidate 2
-
-Get the sources [here](https://github.com/pocl/pocl/releases/tag/v1.0-RC2)
-
-date       | tester | OS           | target(s)        | LLVM version | pocl built with   | results      | notes
----        | ---    | ---          | ------           | ------------ | ----------------- | ------------ | ------
 
 ##### Known Issues
 
