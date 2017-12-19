@@ -46,8 +46,27 @@ Dec 18     | franz  | Ubuntu 16.04 | Core2Quad 8200   | LLVM 4.0     | gcc 5.4.0
 Dec 18     | franz  | Ubuntu 16.04 | Core2Quad 8200   | LLVM 5.0     | gcc 5.4.0         | tier1(-AMD): PASS |
 Dec 18     | franz  | Arch         | Intel i5-2520M   | LLVM 4.0     | gcc 7.2.1         | tier1(-AMD): PASS | 
 Dec 18     | franz  | Arch         | Intel i5-2520M   | LLVM 5.0     | gcc 7.2.1         | tier1(-AMD): PASS | 
+Dec 19     | Pekka  | Ubuntu 16.04 | Intel i5-3320M   | LLVM 5.0.1   | gcc 5.0.1         | tier1(-AMD): PASS, 1 fail (*) |
+
+
+(*)  conformance_integer_ops_micro_1 failed the first time with
+```
+clGetProgramBuildInfo returned an empty log.
+The program we attempted to compile was:
+__kernel void sample_test(__global uint *sourceA, __global uint *destValues)
+{
+  int  tid = get_global_id(0);
+  uint8 tmp = vload8( tid, destValues );
+  tmp %= ( vload8( tid, sourceA ) );
+  vstore8( tmp, tid, destValues );
+}
+```
+
+When executing it again, it works. Perhaps a kcache race condition or similar?
 
 ## 1.0 release candidate 1
+
+
 
 Get the sources [here](https://github.com/pocl/pocl/releases/tag/v1.0-RC1)
 
