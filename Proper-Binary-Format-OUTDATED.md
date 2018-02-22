@@ -1,3 +1,7 @@
+# NOTE: this page is outdated
+
+A binary format has been implemented, very similar to what is described in this document
+
 Background/motivation
 ---------------------
 
