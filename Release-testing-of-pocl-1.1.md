@@ -38,7 +38,10 @@ Get the sources [here](https://github.com/pocl/pocl/releases/tag/v1.1-RC1)
 date       | tester | OS           | target(s)        | LLVM version | pocl built with   | results      | notes
 ---        | ---    | ---          | ------           | ------------ | ----------------- | ------------ | ------
 Feb 22     | franz  | Ubuntu 16.04 | ARM64 / ODROID C2 | 5.0.0       | GCC 5.4.0         | 1 FAIL       | internal tests: test_fabs fails
-Feb 22     | franz  | Ubuntu 16.04 | ARM64 / ODROID XU3 | 5.0.1       | GCC 5.4.0         | 2 FAILS       | internal tests: test_shuffle_half and struct_kernel_arguments fail
+Feb 22     | franz  | Ubuntu 16.04 | ARM64 / ODROID XU3 | 5.0.1      | GCC 5.4.0         | 2 FAILS       | internal tests: test_shuffle_half and struct_kernel_arguments fail
+Feb 22     | franz  | Arch Linux   | Intel 4770       | 6.0.0-RCx    | GCC 7.3.0         | PASS          | tier1+AMD
+Feb 22     | franz  | Debian       | AMD FX 8350      | 6.0.0-RCx    | GCC 6.3.0         | PASS          | tier1+AMD
+
 
 
 ##### Known Issues
