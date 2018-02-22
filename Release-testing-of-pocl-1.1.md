@@ -41,7 +41,7 @@ Feb 22     | franz  | Ubuntu 16.04 | ARM64 / ODROID C2 | 5.0.0       | GCC 5.4.0
 Feb 22     | franz  | Ubuntu 16.04 | ARM64 / ODROID XU3 | 5.0.1      | GCC 5.4.0         | 2 FAILS       | internal tests: test_shuffle_half and struct_kernel_arguments fail
 Feb 22     | franz  | Arch Linux   | Intel 4770       | 6.0.0-RCx    | GCC 7.3.0         | PASS          | tier1+AMD
 Feb 22     | franz  | Debian       | AMD FX 8350      | 6.0.0-RCx    | GCC 6.3.0         | PASS          | tier1+AMD
-Feb 22     | franz  | Ubuntu 15.04 | AMD A10-7800     | 5.0.0git-b20d324 | GCC 4.9.2     | PASS          | tier1+AMD
+Feb 22     | franz  | Ubuntu 15.04 | AMD A10-7800     | 5.0.0git-b20d324 | GCC 4.9.2     | 2 FAILS       | tier1+AMD: piglit_cl_api_link_program an PyOpenCL fail
 Feb 22     | franz  | Ubuntu 16.04 | Core2Quad 8200   | 5.0.1        | GCC 5.4.0         | PASS          | tier1+AMD
 
 
