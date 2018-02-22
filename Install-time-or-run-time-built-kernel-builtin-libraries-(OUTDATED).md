@@ -1,3 +1,7 @@
+# NOTE: this page is outdated
+
+This problem has been (partially) resolved. Runtime CPU+library detection is implemented in pocl's buildsystem and sources, at least for x86-64. On other architectures, Clang/LLVM is incapable of properly identifying CPUs and their properties, thus pocl cannot do runtime detection.
+
 # The Problem
 
 Currently, the target-options are detected at pocl configure time. The specific target options are passed to Clang, LLVM optimizer, and the final code generation phases (llc) to optimally exploit the instruction-set (extensions) of the target at hand. This leads to at least the following problems:
