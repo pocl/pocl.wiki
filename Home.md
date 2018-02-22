@@ -24,10 +24,7 @@
 
 # Feature Ideas and Plans
 
-* [Install-time detection of target features](/pocl/pocl/wiki/Install-time-or-run-time-built-kernel-builtin-libraries)
-* [Proper binary format](Proper-Binary-Format)
+* [Wishlist](Wishlist)
+* [Install-time detection of target features OUTDATED](https://github.com/pocl/pocl/wiki/Install-time-or-run-time-built-kernel-builtin-libraries-OUTDATED)
+* [Proper binary format OUTDATED](https://github.com/pocl/pocl/wiki/Proper-Binary-Format-OUTDATED)
 * [Kernel compiler cache maintenance script](Kernel-Compiler-Cache-Maintenance-Script)
-
-# Release Process
-
-[Testing the latest release](https://github.com/pocl/pocl/wiki/pocl-0.10-release-testing)
