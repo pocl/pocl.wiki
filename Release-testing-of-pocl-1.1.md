@@ -45,10 +45,11 @@ Feb 22     | franz  | Arch Linux   | Intel 4770       | 5.0.0    | GCC 7.3.0    
 Feb 22     | franz  | Debian       | AMD FX 8350      | 5.0.1    | GCC 6.3.0         | PASS          | tier1+AMD
 Feb 22     | franz  | Ubuntu 15.04 | AMD A10-7800     | 5.0.0git-b20d324 | GCC 4.9.2     | 2 FAILS       | tier1+AMD: piglit_cl_api_link_program an PyOpenCL fail
 Feb 22     | franz  | Ubuntu 16.04 | Core2Quad 8200   | 5.0.1        | GCC 5.4.0         | PASS          | tier1+AMD
-Feb 22     | franz  | Arch Linux   | Intel 4770       | 4.0.0        | GCC 7.3.0         | PASS          | tier1+AMD: PyOpenCL fail
-Feb 22     | franz  | Debian       | AMD FX 8350      | 4.0.1        | GCC 6.3.0         | PASS          | tier1+AMD: PyOpenCL fail
-Feb 22     | franz  | Ubuntu 15.04 | AMD A10-7800     | 4.0.1        | GCC 4.9.2         | 1 FAIL       | tier1+AMD: PyOpenCL fail
-Feb 22     | franz  | Ubuntu 16.04 | Core2Quad 8200   | 4.0.0        | GCC 5.4.0         | PASS          | tier1+AMD: PyOpenCL fail
+Feb 22     | franz  | Arch Linux   | Intel 4770       | 4.0.0        | GCC 7.3.0         | 1 FAIL        | tier1+AMD: PyOpenCL fail
+Feb 22     | franz  | Debian       | AMD FX 8350      | 4.0.1        | GCC 6.3.0         | 1 FAIL        | tier1+AMD: PyOpenCL fail
+Feb 22     | franz  | Ubuntu 15.04 | AMD A10-7800     | 4.0.1        | GCC 4.9.2         | 1 FAIL        | tier1+AMD: PyOpenCL fail
+Feb 22     | franz  | Ubuntu 16.04 | Core2Quad 8200   | 4.0.0        | GCC 5.4.0         | 1 FAIL        | tier1+AMD: PyOpenCL fail
+
 
 ##### Known Issues
 
