@@ -50,6 +50,13 @@ Feb 22     | franz  | Debian       | AMD FX 8350      | 4.0.1        | GCC 6.3.0
 Feb 22     | franz  | Ubuntu 15.04 | AMD A10-7800     | 4.0.1        | GCC 4.9.2         | 1 FAIL        | tier1+AMD: PyOpenCL fail
 Feb 22     | franz  | Ubuntu 16.04 | Core2Quad 8200   | 4.0.0        | GCC 5.4.0         | 1 FAIL        | tier1+AMD: PyOpenCL fail
 
+## 1.1 release candidate 2
+
+Get the sources [here](https://github.com/pocl/pocl/releases/tag/v1.1-RC2)
+
+date       | tester | OS           | target(s)        | LLVM version | pocl built with   | results      | notes
+---        | ---    | ---          | ------           | ------------ | ----------------- | ------------ | ------
+
 
 ##### Known Issues
 
