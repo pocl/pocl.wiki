@@ -58,7 +58,7 @@ date       | tester | OS           | target(s)        | LLVM version | pocl buil
 ---        | ---    | ---          | ------           | ------------ | ----------------- | ------------ | ------
 Feb 28     | franz  | Arch Linux   | Intel 4770       | 6.0.0-RCx    | GCC 7.3.0         | PASS         | tier1+AMD
 Feb 28     | franz  | Debian       | AMD FX 8350      | 6.0.0-RCx    | GCC 6.3.0         | PASS         | tier1+AMD
-Feb 28     | franz  | Ubuntu 16.04 | ARM64 / ODROID C2 | 5.0.0       | GCC 5.4.0         | PASS         | 
+Feb 28     | franz  | Ubuntu 16.04 | ARM64 / ODROID C2 | 5.0.0       | GCC 5.4.0         | PASS         | internal tests
 Feb 28     | franz  | Ubuntu 16.04 | ARM32 / ODROID XU3 | 5.0.1      | GCC 5.4.0         | 1 FAIL       | internal tests: test_shuffle_half fails
 Feb 28     | franz  | Arch Linux   | Intel 4770       | 5.0.0        | GCC 7.3.0         | PASS         | tier1+AMD
 Feb 28     | franz  | Debian       | AMD FX 8350      | 5.0.1        | GCC 6.3.0         | PASS         | tier1+AMD
