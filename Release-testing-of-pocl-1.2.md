@@ -37,6 +37,8 @@ Get the sources [here](https://github.com/pocl/pocl/releases/tag/v1.2-RC1)
 
 date       | tester | OS           | target(s)        | LLVM version | pocl built with   | results      | notes
 ---        | ---    | ---          | ------           | ------------ | ----------------- | ------------ | ------
+Aug 7     | franz  | Ubuntu 16.04 | ARM64 / ODROID C2 | 7.0.0 RC1    | GCC 5.4.0         | 54 FAIL      | 57% tests passed - issue 651
+Aug 7     | franz  | Ubuntu 16.04 | ARM32 / ODROID XU3 | 7.0.0 RC1   | GCC 5.4.0         | 1 FAIL       | workgroup loop_with_two_paths_to_the_latch_LOOPS
 Aug 7     | franz  | Ubuntu 16.04 | ARM64 / ODROID C2 | 6.0.0       | GCC 5.4.0         | PASS       | internal tests only
 Aug 7     | franz  | Ubuntu 16.04 | ARM32 / ODROID XU3 | 6.0.0      | GCC 5.4.0         | PASS       | internal tests only
 Aug 7     | franz  | Ubuntu 16.04 | ARM64 / ODROID C2 | 5.0.0       | GCC 5.4.0         | PASS       | internal tests only
