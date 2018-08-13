@@ -53,9 +53,12 @@ Aug 7     | franz  | Ubuntu 16.04 | Core2Quad 8200   | 4.0.0        | GCC 5.4.0 
  Aug 7     | franz  | Debian       | AMD FX 8350      | 6.0.0        | GCC 6.3.0         | 1 FAIL       | issue 656
  Aug 7     | franz  | Arch Linux   | Intel 4770       | 7.0.0 RC1    | GCC 7.3.0         | 1 FAIL       | issue 656
  Aug 7     | franz  | Debian       | AMD FX 8350      | 7.0.0 RC1    | GCC 6.3.0         | 1 FAIL       | issue 656
+ Aug 10    | franz  | Ubuntu 16.04 | Xeon Platinum 8124M | 6.0.1     | GCC 5             | PASS       | internal
+ Aug 10    | franz  | TrueOS (FreeBSD) | Intel 4770       | 6.x          | Clang 6.x         | 1 FAIL     | internal
 
 
 
 ##### Known Issues
 
 [issue 656](https://github.com/pocl/pocl/issues/656) : pocl 1.2 RC1 + PyOpenCL segfault in test_coarse_grain_svm
+
