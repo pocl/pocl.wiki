@@ -1,1 +1,1 @@
-(c) pocl developers 2010-2018
+(c) pocl developers 2010-2019
