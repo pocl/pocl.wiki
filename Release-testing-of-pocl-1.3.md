@@ -51,7 +51,7 @@ Mar 28     | franz  | Arch Linux   | Nvidia GT730       | 7.0.0        | GCC 8.2
 Mar 29     | franz  | Ubuntu 18.04 | Intel 4770         | 6.0.0        | GCC 7.3.0         | PASS         | tier1 tests
 Mar 29     | franz  | Arch Linux   | Intel 4770         | 7.0.0        | GCC 8.2.0         | PASS         | tier1 tests
 Mar 29     | franz  | Arch Linux   | AMD 1700X          | 8.0.0        | GCC 8.2.1         | PASS         | tier1 tests
-
+Apr 1      | isuruf | OSX          | Intel ?            | 6.0.1        | Clang 6.0.1       | PASS         | internal
 
 ##### Known Issues
 
