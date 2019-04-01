@@ -33,8 +33,28 @@ Please add your results to the test log below, or notice pocl developers (via po
 
 Get the sources [here](https://github.com/pocl/pocl/releases/tag/v1.3-RC1)
 
-date       | tester | OS           | target(s)        | LLVM version | pocl built with   | results      | notes
----        | ---    | ---          | ------           | ------------ | ----------------- | ------------ | ------
+date       | tester | OS           | target(s)          | LLVM version | pocl built with   | results      | notes
+---        | ---    | ---          | ------             | ------------ | ----------------- | ------------ | ------
+Mar 28     | franz  | Archlinux    | ARM64 / RPi3       | 8.0.0        | GCC 8.2.1         | PASS         | internal tests only
+Mar 28     | franz  | Ubuntu 18.04 | ARM32 / ODROID XU3 | 8.0.0        | GCC 7.3.0         | 1 FAIL       | issue 683
+Mar 28     | franz  | Archlinux    | ARM64 / RPi3       | 7.0.1        | GCC 8.2.1         | PASS         | internal tests only
+Mar 28     | franz  | Ubuntu 18.04 | ARM32 / ODROID XU3 | 7.1.0        | GCC 7.3.0         | 1 FAIL       | issue 683
+Mar 28     | franz  | Archlinux    | ARM64 / RPi3       | 6.0.1        | GCC 8.2.1         | PASS         | internal tests only
+Mar 28     | franz  | Ubuntu 18.04 | ARM32 / ODROID XU3 | 6.0.0        | GCC 7.3.0         | PASS         | internal tests only
+Mar 28     | franz  | Ubuntu 18.04 | Intel 4770         | 8.0.0        | GCC 7.3.0         | PASS         | internal only
+Mar 28     | franz  | Arch Linux   | AMD 1700X          | 7.0.0        | GCC 8.2.1         | PASS         | internal only
+Mar 28     | franz  | Arch Linux   | AMD 1700X          | 6.0.1        | GCC 8.2.1         | PASS         | internal only
+Mar 28     | franz  | Debian       | AMD FX 8350        | 4.0.1        | GCC 6.3.0         | PASS         | internal only
+Mar 28     | franz  | Arch Linux   | Intel 4770         | 5.0.0        | GCC 8.2.0         | PASS         | internal only
+Mar 28     | franz  | Arch Linux   | Nvidia GT730       | 8.0.0        | GCC 8.2.0         | 1 FAIL       | issue 702, cuda tests only
+Mar 28     | franz  | Arch Linux   | Nvidia GT730       | 7.0.0        | GCC 8.2.0         | PASS         | cuda tests only
+Mar 29     | franz  | Ubuntu 18.04 | Intel 4770         | 6.0.0        | GCC 7.3.0         | PASS         | tier1 tests
+Mar 29     | franz  | Arch Linux   | Intel 4770         | 7.0.0        | GCC 8.2.0         | PASS         | tier1 tests
+Mar 29     | franz  | Arch Linux   | AMD 1700X          | 8.0.0        | GCC 8.2.1         | PASS         | tier1 tests
 
 
 ##### Known Issues
+
+[issue 702](https://github.com/pocl/pocl/issues/702) : pocl 1.2 RC1 + PyOpenCL segfault in test_coarse_grain_svm
+
+[issue 683](https://github.com/pocl/pocl/issues/683) : workgroup/loop_with_two_paths_to_the_latch_LOOPS fails with llvm-7 on i386, armhf
