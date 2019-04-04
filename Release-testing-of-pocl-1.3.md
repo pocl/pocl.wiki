@@ -35,6 +35,7 @@ Get the sources [here](https://github.com/pocl/pocl/releases/tag/v1.3-RC3)
 
 date       | tester | OS           | target(s)          | LLVM version | pocl built with   | results      | notes
 ---        | ---    | ---          | ------             | ------------ | ----------------- | ------------ | ------
+April 4    | Pekka  | Kubuntu 16.04 | Intel Core i7 | 8.0.0 | 5.4.0 | PASS | internal tests only
 
 
 ## 1.3 release candidate 2
