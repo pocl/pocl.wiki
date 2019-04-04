@@ -29,6 +29,14 @@ Note that only LLVM 7.0 and 8.0 are officially supported by this release (older 
 
 Please add your results to the test log below, or notice pocl developers (via pocl-devel mailing list, or #pocl IRC channel). Only after "enough" success reports in a row with no known regressions, we will publish the release.
 
+## 1.3 release candidate 2
+
+Get the sources [here](https://github.com/pocl/pocl/releases/tag/v1.3-RC2)
+
+date       | tester | OS           | target(s)          | LLVM version | pocl built with   | results      | notes
+---        | ---    | ---          | ------             | ------------ | ----------------- | ------------ | ------
+
+
 ## 1.3 release candidate 1
 
 Get the sources [here](https://github.com/pocl/pocl/releases/tag/v1.3-RC1)
