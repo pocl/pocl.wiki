@@ -40,6 +40,9 @@ Sep 6      | franz  | Docker/Debian Buster | Intel i7 6700 | 7.0 | GCC 8.3.0 | P
 Sep 6      | franz  | Docker/Debian Testing | Intel i7 6700 | 7.0 | GCC 9.2.1 | PASS | internal tests only
 Sep 6      | franz  | Docker/Fedora | Intel i7 6700 | 8.0.0 | GCC 9.2.1 | PASS | internal tests only
 Sep 6      | franz  | Docker/Archlinux | Intel i7 6700 | 8.0.1 | GCC 9.1.0 | PASS | internal tests only
+Sep 6      | franz  | Drone.io/Ubuntu 18.04/ARM64 | Cavium ThunderX | 6.0.0 | GCC 7.4.0 | PASS | internal tests only
+Sep 6      | franz  | Drone.io/Ubuntu 18.04/ARM32 | Cavium ThunderX | 6.0.0 | GCC 7.4.0 | PASS | internal tests only
+Sep 6      | franz  | Travis.ci/Mac OS X | Intel IvyBridge | 6.0 | Apple LLVM version 9.1.0 | PASS | internal tests only
 
 
 
