@@ -35,6 +35,13 @@ Get the sources [here](https://github.com/pocl/pocl/releases/tag/v1.4-RC1)
 
 date       | tester | OS           | target(s)          | LLVM version | pocl built with   | results      | notes
 ---        | ---    | ---          | ------             | ------------ | ----------------- | ------------ | ------
+Sep 6      | franz  | Docker/Debian Stretch | Intel i7 6700 | 6.0 | GCC 6.3.0 | PASS | internal tests only
+Sep 6      | franz  | Docker/Debian Buster | Intel i7 6700 | 7.0 | GCC 8.3.0 | PASS | internal tests only
+Sep 6      | franz  | Docker/Debian Testing | Intel i7 6700 | 7.0 | GCC 9.2.1 | PASS | internal tests only
+Sep 6      | franz  | Docker/Fedora | Intel i7 6700 | 8.0.0 | GCC 9.2.1 | PASS | internal tests only
+Sep 6      | franz  | Docker/Archlinux | Intel i7 6700 | 8.0.1 | GCC 9.1.0 | PASS | internal tests only
+
+
 
 ##### Known Issues
 
