@@ -43,7 +43,8 @@ Sep 6      | franz  | Docker/Archlinux | Intel i7 6700 | 8.0.1 | GCC 9.1.0 | PAS
 Sep 6      | franz  | Drone.io/Ubuntu 18.04/ARM64 | Cavium ThunderX | 6.0.0 | GCC 7.4.0 | PASS | internal tests only
 Sep 6      | franz  | Drone.io/Ubuntu 18.04/ARM32 | Cavium ThunderX | 6.0.0 | GCC 7.4.0 | PASS | internal tests only
 Sep 6      | franz  | Travis.ci/Mac OS X | Intel IvyBridge | 6.0 | Apple LLVM version 9.1.0 | PASS | internal tests only
-
+Sep 8      | isuruf | Conda/CentOS6 | Xeon E5-2673 | 8.0.1 | GCC 7.3.0 | PASS | internal tests only
+Sep 8      | isuruf | Conda/Mac OSX | VirtualBox | 8.0.1 | Clang 8.0.1 | PASS | internal tests only, Need https://github.com/pocl/pocl/pull/761
 
 
 ##### Known Issues
