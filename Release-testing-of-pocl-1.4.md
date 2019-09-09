@@ -46,6 +46,12 @@ Sep 6      | franz  | Travis.ci/Mac OS X | Intel IvyBridge | 6.0 | Apple LLVM ve
 Sep 8      | isuruf | Conda/CentOS6 | Xeon E5-2673 | 8.0.1 | GCC 7.3.0 | PASS | internal tests only
 Sep 8      | isuruf | Conda/Mac OSX | VirtualBox | 8.0.1 | Clang 8.0.1 | PASS | internal tests only, Need https://github.com/pocl/pocl/pull/761
 
+## 1.4 release candidate 2
+
+Get the sources [here](https://github.com/pocl/pocl/releases/tag/v1.4-RC2)
+
+date       | tester | OS           | target(s)          | LLVM version | pocl built with   | results      | notes
+---        | ---    | ---          | ------             | ------------ | ----------------- | ------------ | ------
 
 ##### Known Issues
 
