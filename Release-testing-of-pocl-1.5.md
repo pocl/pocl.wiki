@@ -35,6 +35,13 @@ Get the sources [here](https://github.com/pocl/pocl/releases/tag/v1.5-RC1)
 
 date       | tester | OS           | target(s)          | LLVM version | pocl built with   | results      | notes
 ---        | ---    | ---          | ------             | ------------ | ----------------- | ------------ | ------
+Mar 27      | franz  | Ubuntu 18.04 | Ryzen 5 | 10.0.0 | GCC 7.5.0 | PASS | internal + PyOpenCL + piglit + conformance
+Mar 27      | franz  | Drone.io/Ubuntu 18.04/ARM64 | Cavium ThunderX | 9.0 | GCC 7.5.0 | PASS | internal tests only
+Mar 27      | franz  | Drone.io/Ubuntu 18.04/ARM32 | Cavium ThunderX | 9.0 | GCC 7.5.0 | PASS | internal tests only
+Mar 27      | franz  | Drone.io/Ubuntu 18.04/ARM64 | Cavium ThunderX | 6.0.0 | GCC 7.5.0 | PASS | internal tests only
+Mar 27      | franz  | Drone.io/Ubuntu 18.04/ARM32 | Cavium ThunderX | 6.0.0 | GCC 7.5.0 | PASS | internal tests only
+Mar 27      | franz  | Travis.ci/Mac OS X | Intel IvyBridge | 6.0 | Apple LLVM version 9.1.0 | PASS | internal tests only
+
 
 ##### Known Issues
 
