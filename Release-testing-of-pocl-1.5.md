@@ -41,7 +41,56 @@ Mar 27      | franz  | Drone.io/Ubuntu 18.04/ARM32 | Cavium ThunderX | 9.0 | GCC
 Mar 27      | franz  | Drone.io/Ubuntu 18.04/ARM64 | Cavium ThunderX | 6.0.0 | GCC 7.5.0 | PASS | internal tests only
 Mar 27      | franz  | Drone.io/Ubuntu 18.04/ARM32 | Cavium ThunderX | 6.0.0 | GCC 7.5.0 | PASS | internal tests only
 Mar 27      | franz  | Travis.ci/Mac OS X | Intel IvyBridge | 6.0 | Apple LLVM version 9.1.0 | PASS | internal tests only
+Mar 30      | franz  | Debian 10 | ODROID C2 | 6.0 | GCC 8.3.0 | PASS | internal tests only
+Mar 30      | franz  | Debian 10 | ODROID C2 | 7.0 | GCC 8.3.0 | PASS | internal tests only
+Mar 30      | franz  | Debian 10 | ODROID C2 | 8.0 | GCC 8.3.0 | PASS | internal tests only
+Mar 30      | franz  | Debian 10 | ODROID C2 | 9.0 | GCC 8.3.0 | PASS | internal tests only
+Mar 30      | franz  | Debian 10 | ODROID C2 | 10.0 | GCC 8.3.0 | PASS | internal tests only
+Mar 30      | franz  | Debian 10 | ODROID XU3 | 6.0 | GCC 8.3.0 | PASS | internal tests only
+Mar 30      | franz  | Debian 10 | ODROID XU3 | 7.0 | GCC 8.3.0 | PASS | internal tests only
+Mar 30      | franz  | Debian 10 | ODROID XU3 | 8.0 | GCC 8.3.0 | PASS | internal tests only
+Mar 30      | franz  | Debian 10 | ODROID XU3 | 9.0 | GCC 8.3.0 | PASS | internal tests only
+Mar 30      | franz  | Debian 10 | ODROID XU3 | 10.0 | GCC 8.3.0 | PASS | internal tests only
+Mar 31      | franz  | Arch Linux | Intel Haswell | 6.0.1 | GCC 8.2.1 | PASS | internal tests only
+Mar 31      | franz  | Arch Linux | Intel Haswell | 9.0.1 | GCC 9.2.0 | PASS | internal tests only
+Mar 31      | franz  | Arch Linux | Intel Haswell | 10.0.0 | GCC 9.2.1 | PASS | internal tests only
+Mar 31      | franz  | Ubuntu/16.04 | Intel Haswell | 6.0.1 | GCC 5.4.0 | PASS | internal+tier1+conformance
+Mar 31      | franz  | Ubuntu/18.04 | Intel Haswell | 7.1.0 | GCC 7.4.0 | PASS | internal+tier1+conformance
+Mar 31      | franz  | Ubuntu/18.04 | Intel Haswell | 8.0.1 | GCC 7.4.0 | PASS | internal+tier1+conformance
+Mar 31      | franz  | Ubuntu/18.04 | Intel Haswell | 9.0.1 | GCC 7.4.0 | PASS | internal+tier1+conformance
+Mar 31      | franz  | Ubuntu/18.04 | Intel Haswell | 10.0.0 | GCC 7.5.0 | PASS | internal+tier1+conformance
+Mar 31      | franz  | Ubuntu/18.04 | Intel Haswell | 6.0.1 | GCC 7.4.0 | PASS | TCE tests
+Mar 31      | franz  | Ubuntu/18.04 | Intel Haswell | 7.1.0 | GCC 7.4.0 | FAIL | 4 TCE tests fail (possibly miscompiled TCE) see [1]
+Mar 31      | franz  | Ubuntu/18.04 | Intel Haswell | 8.0.1 | GCC 7.4.0 | PASS | TCE tests
+Mar 31      | franz  | Ubuntu/18.04 | Intel Haswell | 9.0.1 | GCC 7.4.0 | PASS | TCE tests
+Mar 31      | franz  | Ubuntu/18.04 | Intel Haswell | 10.0.0 | GCC 7.5.0 | PASS | TCE tests
+Mar 31      | franz  | Docker/Ubuntu 19.10 | Intel Haswell | 9.0.0 | GCC 9.2.1 | PASS | internal tests only
+Mar 31      | franz  | Docker/Ubuntu 16.04 64bit | Intel Haswell | 8.0.1 | GCC 5.4.0 | PASS | internal tests only
+Mar 31      | franz  | Docker/Ubuntu 16.04 32bit | Intel Haswell | 8.0.1 | GCC 5.4.0 | FAIL | internal tests only, see [2]
+Mar 31      | franz  | Docker/Centos 8 | Intel Haswell | 8.0.1 | GCC 8.3.1 | PASS | internal tests only
+Mar 31      | franz  | Docker/Fedora 31 | Intel Haswell | 9.0.1 | GCC 9.2.1 | PASS | internal tests only
+Mar 31      | franz  | Docker/Debian Testing | Intel Haswell | 9.0.1 | GCC 9.3.0 | PASS | internal tests only
+Mar 31      | franz  | Docker/Debian Stretch | Intel Haswell | 6.0.0 | GCC 6.3.0 | PASS | internal tests only
+Mar 31      | franz  | Docker/Debian Buster | Intel Haswell | 7.0.1 | GCC 8.3.0 | PASS | internal tests only
+Mar 31      | franz  | Docker/Arch Linux | Intel Haswell | 9.0.1 | GCC 9.3.0 | PASS | internal tests only
 
 
 ##### Known Issues
+
+[1] TCE + LLVM 7.0: The following tests FAILED:
+```
+	126 - tcele/multi_AS_copy (Failed)
+	127 - examples/example0 (Child aborted)
+	129 - examples/example1_dot_product (Child aborted)
+	131 - examples/example2 (Child aborted)
+	133 - examples/example2a (Child aborted)
+```
+
+[2] Ubuntu 16.04 / 32b: The following tests FAILED:
+```
+	 19 - kernel/test_ilogb (Failed)
+	 20 - kernel/test_ldexp (Failed)
+	 34 - kernel/test_printf (Failed)
+	 85 - regression/struct_kernel_arguments (Failed)
+```
 
