@@ -74,7 +74,7 @@ Mar 31      | franz  | Docker/Debian Stretch | Intel Haswell | 6.0.0 | GCC 6.3.0
 Mar 31      | franz  | Docker/Debian Buster | Intel Haswell | 7.0.1 | GCC 8.3.0 | PASS | internal tests only
 Mar 31      | franz  | Docker/Arch Linux | Intel Haswell | 9.0.1 | GCC 9.3.0 | PASS | internal tests only
 April 1     | @pjaaskel | KUbuntu 18.04 LTS |  Intel(R) Core(TM) i7-7500U | 10.0 | GCC 7.5.0 | PASS | internal tests + Glow/inception_v1
-April 1     | Jianbin | Kylin Linux 3.14.57 |  Phytium 2000+/64 | 10.0 | GCC 8.2.0 | PASS | internal tests only
+April 1     | Jianbin | Kylin Linux 3.14.57-aarch64 |  Phytium 2000+/64 | 10.0 | GCC 8.2.0 | PASS | internal tests only
 
 ##### Known Issues
 
