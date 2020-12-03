@@ -1,3 +1,7 @@
+# POCL 1.6 Release
+
+[Release testing of pocl 1.6](Release-testing-of-pocl-1.6)
+
 # POCL 1.5 Release
 
 [Release testing of pocl 1.5](Release-testing-of-pocl-1.5)
