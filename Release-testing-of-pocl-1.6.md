@@ -43,6 +43,7 @@ Dec 10     | isuruf | CentOS7      | Power9             | 11.0.0       | GCC 9.3
 Dec 10     | isuruf | CentOS6      | Intel Skylake-SP   | 11.0.0       | GCC 9.3.0         | PASS         | internal tests only (Azure CI)
 Dec 10     | isuruf | Debian       | Intel Sandybridge + GeForce GTX TITAN X | 11.0.0       | GCC 9.3.0         | PASS         | internal tests + CUDA tests
 Dec 10     | isuruf | RHEL7        | Power9 + Tesla V100 | 11.0.0       | GCC 9.3.0         | PASS         | internal tests + CUDA tests
+Dec 9      | inducer| Debian       | Intel Ivy Bridge    | 11.0.0       | GCC 10.2.0        | PASS         | Science codes used in my group
 
 ##### Known Issues
 
