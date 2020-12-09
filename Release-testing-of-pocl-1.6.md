@@ -37,8 +37,10 @@ date       | tester | OS           | target(s)          | LLVM version | pocl bu
 ---        | ---    | ---          | ------             | ------------ | ----------------- | ------------ | ------
 Dec 9      | isuruf | macOS 11.0   | Apple A12Z Bionic  | 11.0.0       | Clang 11.0.0      | PASS         | internal tests only
 Dec 9      | isuruf | macOS 10.13  | Intel Sandybridge  | 11.0.0       | Clang 11.0.0      | PASS         | internal tests only
-Dec 9      | isuruf | CentOS7      | Cavium ThunderX    | 11.0.0       | GCC 9.3.0         | PASS         | internal tests only
-Dec 9      | isuruf | macOS 10.15  | Intel Ivybridge    | 11.0.0       | Clang 11.0.0      | PASS         | internal tests only
+Dec 9      | isuruf | CentOS7      | Cavium ThunderX    | 11.0.0       | GCC 9.3.0         | PASS         | internal tests only (Drone CI)
+Dec 9      | isuruf | macOS 10.15  | Intel Ivybridge    | 11.0.0       | Clang 11.0.0      | PASS         | internal tests only (Azure CI)
+Dec 10     | isuruf | CentOS7      | Power9             | 11.0.0       | GCC 9.3.0         | PASS         | internal tests only (Travis CI)
+Dec 10     | isuruf | CentOS6      | Intel Skylake-SP   | 11.0.0       | GCC 9.3.0         | PASS         | internal tests only (Azure CI)
 
 ##### Known Issues
 
