@@ -35,7 +35,8 @@ Get the sources [here](https://github.com/pocl/pocl/releases/tag/v1.6-RC1)
 
 date       | tester | OS           | target(s)          | LLVM version | pocl built with   | results      | notes
 ---        | ---    | ---          | ------             | ------------ | ----------------- | ------------ | ------
-
+Dec 9      | isuruf | macOS        | Apple A12Z Bionic  | 11.0         | Clang 11.0.0      | PASS         | internal tests only
+Dec 9      | isuruf | macOS        | Intel Sandybridge  | 11.0         | Clang 11.0.0      | PASS         | internal tests only
 
 ##### Known Issues
 
