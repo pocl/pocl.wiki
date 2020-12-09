@@ -42,6 +42,7 @@ Dec 9      | isuruf | macOS 10.15  | Intel Ivybridge    | 11.0.0       | Clang 1
 Dec 10     | isuruf | CentOS7      | Power9             | 11.0.0       | GCC 9.3.0         | PASS         | internal tests only (Travis CI)
 Dec 10     | isuruf | CentOS6      | Intel Skylake-SP   | 11.0.0       | GCC 9.3.0         | PASS         | internal tests only (Azure CI)
 Dec 10     | isuruf | Debian       | Intel Sandybridge + GeForce GTX TITAN X | 11.0.0       | GCC 9.3.0         | PASS         | internal tests + CUDA tests
+Dec 10     | isuruf | RHEL7        | Power9 + Tesla V100 | 11.0.0       | GCC 9.3.0         | PASS         | internal tests + CUDA tests
 
 ##### Known Issues
 
