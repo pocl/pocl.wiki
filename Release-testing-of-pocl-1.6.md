@@ -33,17 +33,18 @@ Please add your results to the test log below, or notice pocl developers (via po
 
 Get the sources [here](https://github.com/pocl/pocl/releases/tag/v1.6-RC1)
 
-date       | tester | OS           | target(s)          | LLVM version | pocl built with   | results      | notes
----        | ---    | ---          | ------             | ------------ | ----------------- | ------------ | ------
-Dec 9      | isuruf | macOS 11.0   | Apple A12Z Bionic  | 11.0.0       | Clang 11.0.0      | PASS         | internal tests only
-Dec 9      | isuruf | macOS 10.13  | Intel Sandybridge  | 11.0.0       | Clang 11.0.0      | PASS         | internal tests only
-Dec 9      | isuruf | CentOS7      | Cavium ThunderX    | 11.0.0       | GCC 9.3.0         | PASS         | internal tests only (Drone CI)
-Dec 9      | isuruf | macOS 10.15  | Intel Ivybridge    | 11.0.0       | Clang 11.0.0      | PASS         | internal tests only (Azure CI)
-Dec 10     | isuruf | CentOS7      | Power9             | 11.0.0       | GCC 9.3.0         | PASS         | internal tests only (Travis CI)
-Dec 10     | isuruf | CentOS6      | Intel Skylake-SP   | 11.0.0       | GCC 9.3.0         | PASS         | internal tests only (Azure CI)
-Dec 10     | isuruf | Debian       | Intel Sandybridge + GeForce GTX TITAN X | 11.0.0       | GCC 9.3.0         | PASS         | internal tests + CUDA tests
-Dec 10     | isuruf | RHEL7        | Power9 + Tesla V100 | 11.0.0       | GCC 9.3.0         | PASS         | internal tests + CUDA tests
-Dec 9      | inducer| Debian       | Intel Ivy Bridge    | 11.0.0       | GCC 10.2.0        | PASS         | Science codes used in my group
+date       | tester | OS             | target(s)          | LLVM version | pocl built with   | results      | notes
+---        | ---    | ---            | ------             | ------------ | ----------------- | ------------ | ------
+Dec 9      | isuruf | macOS 11.0     | Apple A12Z Bionic  | 11.0.0       | Clang 11.0.0      | PASS         | internal tests only
+Dec 9      | isuruf | macOS 10.13    | Intel Sandybridge  | 11.0.0       | Clang 11.0.0      | PASS         | internal tests only
+Dec 9      | isuruf | CentOS7        | Cavium ThunderX    | 11.0.0       | GCC 9.3.0         | PASS         | internal tests only (Drone CI)
+Dec 9      | isuruf | macOS 10.15    | Intel Ivybridge    | 11.0.0       | Clang 11.0.0      | PASS         | internal tests only (Azure CI)
+Dec 10     | isuruf | CentOS7        | Power9             | 11.0.0       | GCC 9.3.0         | PASS         | internal tests only (Travis CI)
+Dec 10     | isuruf | CentOS6        | Intel Skylake-SP   | 11.0.0       | GCC 9.3.0         | PASS         | internal tests only (Azure CI)
+Dec 10     | isuruf | Debian         | Intel Sandybridge + GeForce GTX TITAN X | 11.0.0       | GCC 9.3.0         | PASS         | internal tests + CUDA tests
+Dec 10     | isuruf | RHEL7          | Power9 + Tesla V100 | 11.0.0       | GCC 9.3.0         | PASS         | internal tests + CUDA tests
+Dec 9      | inducer| Debian         | Intel Ivy Bridge    | 11.0.0       | GCC 10.2.0        | PASS         | Science codes used in my group
+Dec 10     | jansol | Ubuntu 18.04.5 | AMD Zen+ + GeForce GTX 2080Ti | 10.0.0       | GCC 10.1.0        | PASS | internal tests + piglit + PyOpenCL + conformance suite micro
 
 ##### Known Issues
 
