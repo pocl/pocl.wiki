@@ -45,7 +45,41 @@ Dec 10     | isuruf | Debian         | Intel Sandybridge + GeForce GTX TITAN X |
 Dec 10     | isuruf | RHEL7          | Power9 + Tesla V100 | 11.0.0       | GCC 9.3.0         | PASS         | internal tests + CUDA tests
 Dec 9      | inducer| Debian         | Intel Ivy Bridge    | 11.0.0       | GCC 10.2.0        | PASS         | Science codes used in my group
 Dec 10     | jansol | Ubuntu 18.04.5 | AMD Zen+ + GeForce GTX 2080Ti | 10.0.0       | GCC 10.1.0        | PASS | internal tests + piglit + PyOpenCL + conformance suite micro
+Dec 2      | mbabej  | Drone.io/Ubuntu 18.04/ARM64 | Cavium ThunderX | 6.0.0 | GCC 7.5.0 | PASS | internal tests only
+Dec 2      | mbabej  | Drone.io/Ubuntu 18.04/ARM64 | Cavium ThunderX | 9.0 | GCC 7.5.0 | PASS | internal tests only
+Dec 2      | mbabej  | Drone.io/Ubuntu 20.04/ARM64 | Cavium ThunderX | 10.0 | GCC 9.3.0 | PASS | internal tests only
+Dec 3      | mbabej  | Debian 10 | ODROID C2 | 6.0 | GCC 9.3.0 | PASS | internal tests only
+Dec 3      | mbabej  | Debian 10 | ODROID C2 | 8.0 | GCC 9.3.0 | PASS | internal tests only
+Dec 3      | mbabej  | Debian 10 | ODROID C2 | 10.0 | GCC 9.3.0 | PASS | internal tests only
+Dec 3      | mbabej  | Debian 10 | ODROID C2 | 11.0 | GCC 9.3.0 | PASS | internal tests only
+Dec 3      | mbabej  | Debian 10 | ODROID XU3 | 6.0 | GCC 9.3.0 | PASS | internal tests only
+Dec 3      | mbabej  | Debian 10 | ODROID XU3 | 8.0 | GCC 9.3.0 | PASS | internal tests only
+Dec 3      | mbabej  | Debian 10 | ODROID XU3 | 10.0 | GCC 9.3.0 | PASS | internal tests only
+Dec 3      | mbabej  | Debian 10 | ODROID XU3 | 11.0 | GCC 9.3.0 | PASS | internal tests only
+Dec 3      | mbabej  | Ubuntu 18.04 | Ryzen 5 | 11.0.0 | GCC 8.4.0 | PASS | internal + AMDSDK 3.0 + PyOpenCL + piglit + conformance micro
+Dec 4      | mbabej  | Ubuntu/18.04 | Quadro P600 | 8.0.1 | GCC 7.5.0 | PASS | CUDA 
+Dec 4      | mbabej  | Ubuntu/18.04 | Quadro P600 | 10.0.1 | GCC 7.5.0 | PASS | CUDA
+Dec 4      | mbabej  | Ubuntu/18.04 | Quadro P600 | 11.0.0 | GCC 7.5.0 | 1 FAIL | CUDA [1]
+Dec 4      | mbabej  | Ubuntu/18.04 | AMD Ryzen | 6.0.1 | GCC 7.4.0 | PASS | TCE tests
+Dec 4      | mbabej  | Ubuntu/18.04 | AMD Ryzen | 8.0.1 | GCC 7.4.0 | FAIL | TCE tests: all fail
+Dec 4      | mbabej  | Ubuntu/18.04 | AMD Ryzen | 10.0.0 | GCC 8.4.0 | PASS | TCE tests
+Dec 4      | mbabej  | Ubuntu/18.04 | AMD Ryzen | 11.0.0 | GCC 8.4.0 | PASS | TCE tests
+Dec 4      | mbabej  | Arch Linux | AMD Ryzen | 8.0.1 | GCC 8.2.1 | PASS | internal tests only
+Dec 4      | mbabej  | Arch Linux | AMD Ryzen | 10.0.0 | GCC 10.2.0 | PASS | internal tests only
+Dec 4      | mbabej  | Arch Linux | AMD Ryzen | 11.0.0 | GCC 10.2.0 | PASS | internal tests only
+Dec 4      | mbabej  | Ubuntu/16.04 | AMD Ryzen | 6.0.1 | GCC 5.4.0 | PASS | internal+tier1
+Dec 4      | mbabej  | Ubuntu/18.04 | AMD Ryzen | 8.0.1 | GCC 7.4.0 | PASS | internal+tier1
+Dec 4      | mbabej  | Ubuntu/18.04 | AMD Ryzen | 10.0.1 | GCC 7.5.0 | PASS | internal+tier1
+Dec 4      | mbabej  | Ubuntu/18.04 | AMD Ryzen | 11.0.0 | GCC 7.5.0 | PASS | internal+tier1
+Dec 4      | mbabej  | Docker/Debian Testing | AMD Ryzen | 9.0.1 | GCC 10.2.0 | PASS | internal tests only
+Dec 4      | mbabej  | Docker/Debian Stretch | AMD Ryzen | 6.0.0 | GCC 6.3.0 | PASS | internal tests only
+Dec 4      | mbabej  | Docker/Debian Buster | AMD Ryzen | 7.0.1 | GCC 8.3.0 | PASS | internal tests only
+Dec 4      | mbabej  | Docker/Fedora 33 | AMD Ryzen | 11.0.1 | GCC 10.2.1 | PASS | internal tests only
+Dec 4      | mbabej  | Docker/Arch Linux | AMD Ryzen | 11.0.0 | GCC 10.2.0  | PASS | internal tests only
+Dec 4      | mbabej  | Docker/Centos 8 | AMD Ryzen | 9.0.1 | GCC 8.3.1 | PASS | internal tests only
+Dec 4      | mbabej  | Docker/Ubuntu 18.04 distro build | AMD Ryzen | 6.0.1 | GCC 7.5.0 | PASS | internal tests only
 
 ##### Known Issues
 
+[1] https://github.com/pocl/pocl/issues/884
 
