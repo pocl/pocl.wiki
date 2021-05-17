@@ -50,13 +50,13 @@ May 14      | mbabej  | Arch Linux | AMD Ryzen | 7.1.0 | GCC 8.2.1 | PASS | pthr
 May 14      | mbabej  | Arch Linux | AMD Ryzen | 10.0.0 | GCC 10.2.0 | PASS | pthread / internal tests only
 May 14      | mbabej  | Arch Linux | AMD Ryzen | 11.0.1 | GCC 10.2.0 | PASS | pthread / internal tests only
 May 14      | mbabej  | Arch Linux | AMD Ryzen | 12.0.0 | GCC 9.2.1 | PASS | pthread / internal tests only
-
 May 14      | mbabej  | Ubuntu/18.04 | AMD Ryzen | 8.0.1 | GCC 7.4.0 | 1 FAIL | internal+tier1 [2]
 May 14      | mbabej  | Ubuntu/18.04 | AMD Ryzen | 10.0.1 | GCC 7.5.0 | 1 FAIL | internal+tier1 [2]
 May 14      | mbabej  | Ubuntu/18.04 | AMD Ryzen | 11.0.0 | GCC 7.5.0 | 1 FAIL | internal+tier1 [2]
-
+May 14      | mbabej  | Ubuntu/18.04 | AMD Ryzen | 12.0.0 | GCC 7.5.0 | 1 FAIL | internal+tier1 [2]
 
 ##### Known Issues
 
 [1] https://github.com/pocl/pocl/issues/884
+
 [2] PyOpenCL fails one test, which tries to use clCreateProgramWithIL, which returns an error unless PoCL is compiled with SPIR-V support (by default it isn't). Likely a consequence of PoCL changing platform version to 3.0
