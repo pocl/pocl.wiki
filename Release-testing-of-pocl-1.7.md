@@ -31,6 +31,9 @@ Please add your results to the test log below, or notice pocl developers (via po
 
 ## 1.7 release candidate 1
 
+date       | tester | OS             | target(s)          | LLVM version | pocl built with   | results      | notes
+---        | ---    | ---            | ------             | ------------ | ----------------- | ------------ | ------
+
 May 14      | mbabej  | Debian 10 | ODROID C2 | 7.0 | GCC 9.3.0 | PASS | internal tests only
 May 14      | mbabej  | Debian 10 | ODROID C2 | 11.0 | GCC 9.3.0 | PASS | internal tests only
 May 14      | mbabej  | Debian 10 | ODROID C2 | 12.0 | GCC 9.3.0 | PASS | internal tests only
