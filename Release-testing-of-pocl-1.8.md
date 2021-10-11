@@ -25,7 +25,7 @@ build for more thorough tests (tier1 minus AMDSDK3):
 
 To build the PyOpenCL testsuite, you will need python 3.x + virtualenv + python mako + numpy installed.
 
-Note that only LLVM 12.0 and 11.0 are officially supported by this release (older may work up to 6.0, but any bugs found will be low-priority).
+Note that only LLVM 13.0 and 12.0 are officially supported by this release (older may work up to 6.0, but any bugs found will be low-priority).
 
 Please add your results to the test log below, or notice pocl developers (via pocl-devel mailing list, or #pocl IRC channel). Only after "enough" success reports in a row with no known regressions, we will publish the release.
 
