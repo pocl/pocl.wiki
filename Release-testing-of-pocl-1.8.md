@@ -73,6 +73,7 @@ Oct 1      | mbabej  | Ubuntu/20.04 | AMD Ryzen (znver1) | 12.0 | GCC 9.3.0 | PA
 Oct 1      | mbabej  | Ubuntu/20.04 | AMD Ryzen (znver1) | 13.0 | GCC 9.3.0 | PASS | tier1 
 Oct 11     | jansol  | macOS 11.6 | Intel Skylake | 13.0 | CLANG 13.0 | FAIL | Does not build, see #991
 Oct 12     | jansol  | Ubuntu/20.04 | AMD Threadripper (znver1) | 12.0 | GCC 9.3.0 | PASS | make check_tier1; intermittent failures when running tests in parallel
+Oct 12     | jansol  | macOS 11.6 | Intel Skylake | 13.0 | CLANG 13.0 | PASS | internal tests only
 
 
 
