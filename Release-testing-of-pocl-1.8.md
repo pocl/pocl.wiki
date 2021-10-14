@@ -84,4 +84,5 @@ Oct 14     | Jianbin  | Linux 5.4.0/ARM64 | Phytium 2000+ | 13.0 | GCC 9.3.0 | 2
 ##### Known Issues
 
 [1] test_issue_757 seems to fail on Cavium but works on ODROID 32bit ARM
+
 [2] test_dlopen_[libpocl | device_basic | device_pthread] failed on the three ARM64 processors.
