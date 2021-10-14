@@ -74,9 +74,9 @@ Oct 1      | mbabej  | Ubuntu/20.04 | AMD Ryzen (znver1) | 13.0 | GCC 9.3.0 | PA
 Oct 11     | jansol  | macOS 11.6 | Intel Skylake | 13.0 | CLANG 13.0 | FAIL | Does not build, see #991
 Oct 12     | jansol  | Ubuntu/20.04 | AMD Threadripper (znver1) | 12.0 | GCC 9.3.0 | PASS | make check_tier1; intermittent failures when running tests in parallel
 Oct 12     | jansol  | macOS 11.6 | Intel Skylake | 13.0 | CLANG 13.0 | PASS | internal tests only
-Oct 14     | Jianbin  | Linux 4.19.46/ARM64 | Huawei Kunpeng920 | 13.0 | GCC 8.3 | 3 FAIL | internal tests only
-Oct 14     | Jianbin  | Linux 4.19.46/ARM64 | Cavium ThunderX2 | 13.0 | GCC 8.2.1 | 3 FAIL | internal tests only
-Oct 14     | Jianbin  | Linux 5.4.0/ARM64 | Phytium 2000+ | 13.0 | GCC 9.3.0 | 3 FAIL | internal tests only
+Oct 14     | Jianbin  | Linux 4.19.46/ARM64 | Huawei Kunpeng920 | 13.0 | GCC 8.3 | 2 FAIL | internal tests only
+Oct 14     | Jianbin  | Linux 4.19.46/ARM64 | Cavium ThunderX2 | 13.0 | GCC 8.2.1 | 2 FAIL | internal tests only
+Oct 14     | Jianbin  | Linux 5.4.0/ARM64 | Phytium 2000+ | 13.0 | GCC 9.3.0 | 2 FAIL | internal tests only
 
 
 
@@ -84,3 +84,4 @@ Oct 14     | Jianbin  | Linux 5.4.0/ARM64 | Phytium 2000+ | 13.0 | GCC 9.3.0 | 3
 ##### Known Issues
 
 [1] test_issue_757 seems to fail on Cavium but works on ODROID 32bit ARM
+[2] test_dlopen_[libpocl | device_basic | device_pthread] failed on the three ARM64 processors.
