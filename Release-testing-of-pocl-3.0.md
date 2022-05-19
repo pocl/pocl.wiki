@@ -1,6 +1,6 @@
 # Release testing of pocl 3.0
 
-Current blockers [here](https://github.com/pocl/pocl/milestones/3.0)
+Current blockers [here](https://github.com/pocl/pocl/milestone/17)
 
 Detailed build instructions (with interesting build options) [are here](https://github.com/pocl/pocl/tree/release_3_0/doc/sphinx/source/install.rst)
 
