@@ -29,7 +29,7 @@ To build the PyOpenCL testsuite, you will need python 3.x + virtualenv + python 
 
 Note that only LLVM 14.0 and 13.0 are officially supported by this release (older may work up to 6.0, but any bugs found will be low-priority).
 
-Please add your results to the test log below, or notice pocl developers (via pocl-devel mailing list, or #pocl IRC channel). Only after "enough" success reports in a row with no known regressions, we will publish the release.
+Please add your results to the test log below, or notice pocl developers (via Issues or the pocl-devel mailing list). Only after "enough" success reports in a row with no known regressions, we will publish the release.
 
 ## 3.0 release candidate 1
 
