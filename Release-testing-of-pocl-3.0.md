@@ -31,7 +31,7 @@ Note that only LLVM 14.0 and 13.0 are officially supported by this release (olde
 
 Please add your results to the test log below, or notice pocl developers (via Issues or the pocl-devel mailing list). Only after "enough" success reports in a row with no known regressions, we will publish the release.
 
-## 3.0 release candidate 1
+## 3.0 [release candidate 1](https://github.com/pocl/pocl/releases/tag/v3.0-RC1)
 
 date        | tester  | OS             | target(s)          | LLVM version | pocl built with   | results      | notes
 ---         | ---     | ---            | ------             | ------------ | ----------------- | ------------ | ------
