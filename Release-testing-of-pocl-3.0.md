@@ -14,18 +14,18 @@ Short build & install & test guide:
   * `make install`
   * test your favourite OpenCL app against the installed libpocl.so
 
-build for more thorough tests (tier1 minus AMDSDK3):
+build for more thorough tests (tier1):
 
   * `mkdir build; cd build; cmake '-DENABLE_TESTSUITES=piglit;PyOpenCL;conformance' <OPTIONS> <pocl-source-dir> -DCMAKE_INSTALL_PREFIX=/YOUR/INST/PREFIX`
   * `make -j<jobs>`
   * `make -j<jobs> prepare_examples`
-  * `ctest -j<jobs> -L 'internal|PyOpenCL|piglit|conformance_suite_micro'` to run the tests in parallel
+  * `ctest -j<jobs> -L 'internal|piglit|PyOpenCL|conformance_suite_micro|CLBlast|shoc'` to run the tests in parallel
   * `make install`
   * test your favourite OpenCL app against the installed libpocl.so
 
 **NOTE** some tests (`conformance_compiler, conformance_relationals_shuffle, conformance_math_*`) from the conformance testsuite may fail. Details on known issues in CTS are [here](https://github.com/pocl/pocl/tree/release_3_0/doc/sphinx/source/conformance.rst)
 
-To build the PyOpenCL testsuite, you will need python 3.x + virtualenv + python mako + numpy installed.
+To build the PyOpenCL testsuite, you will need python 3.x + virtualenv + python mako + numpy installed. To build the CLBlast test suite, you will need some other BLAS library installed, such as libopenblas.
 
 Note that only LLVM 14.0 and 13.0 are officially supported by this release (older may work up to 6.0, but any bugs found will be low-priority).
 
@@ -36,9 +36,11 @@ Please add your results to the test log below, or notice pocl developers (via Is
 date        | tester  | OS             | target(s)          | LLVM version | pocl built with   | results      | notes
 ---         | ---     | ---            | ------             | ------------ | ----------------- | ------------ | ------
 May 20      | jansol  | Ubuntu/22.04   | AMD Ryzen (znver1) | 14.0         | GCC 11.2.0        | PASS         | internal tests only
+May 27      | jansol  | Ubuntu/22.04   | AMD Ryzen (znver1) | 14.0         | GCC 11.2.0        | PASS         | tier1
 
 
 
 
 
 ##### Known Issues
+* The conformance test suite may not build with some some more recent compilers, see [upstream PR](https://github.com/KhronosGroup/OpenCL-CTS/pull/1430)
