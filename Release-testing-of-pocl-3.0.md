@@ -35,8 +35,9 @@ Please add your results to the test log below, or notice pocl developers (via Is
 
 date        | tester  | OS             | target(s)          | LLVM version | pocl built with   | results      | notes
 ---         | ---     | ---            | ------             | ------------ | ----------------- | ------------ | ------
-May 20      | jansol  | Ubuntu/22.04   | AMD Ryzen (znver1) | 14.0         | GCC 11.2.0        | PASS         | internal tests only
-May 27      | jansol  | Ubuntu/22.04   | AMD Ryzen (znver1) | 14.0         | GCC 11.2.0        | PASS         | tier1
+May 20      | jansol  | Ubuntu/22.04   | AMD Ryzen (znver1) | 14.0.0       | GCC 11.2.0        | PASS         | internal tests only
+May 27      | jansol  | Ubuntu/22.04   | AMD Ryzen (znver1) | 14.0.0       | GCC 11.2.0        | PASS         | tier1
+May 30      | jansol  | Ubuntu/22.04   | AMD Ryzen (znver1) | 13.0.0       | GCC 11.2.0        | PASS         | tier1
 
 
 
