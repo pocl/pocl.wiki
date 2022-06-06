@@ -41,6 +41,7 @@ May 30      | jansol  | Ubuntu/22.04   | AMD Ryzen (znver1) | 13.0.1       | GCC
 May 31      | jansol  | Ubuntu/22.04   | AMD Ryzen (znver1) | 12.0.1       | GCC 11.2.0        | PASS         | tier1
 May 31      | jansol  | Ubuntu/22.04   | AMD Ryzen (znver1) | 11.1.0       | GCC 11.2.0        | PASS         | tier1
 Jun 01      | jansol  | Ubuntu/22.04   | NVIDIA GeForce RTX 2080 Ti | 14.0.0 | GCC 11.2.0      | 3 FAIL       | CUDA 11.5; 'CUDA_ERROR_INVALID_VALUE: invalid argument' from scalarwave, clSetEventCallback, clFinish
+Jun 06      | jansol  | macOS/12.4     | Intel Skylake      | 13.0.1       | AppleClang 13.1.6 | 145 FAIL     | internal only; only builds with ENABLE_SLEEF=OFF
 
 
 
