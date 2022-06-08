@@ -45,6 +45,8 @@ Jun 06      | jansol  | macOS/12.4     | Intel Skylake      | 13.0.1       | App
 Jun 08      | isuruf  | CentOS 7       | Intel Skylake      | 12.0.1       | GCC 10.3.0        | PASS         | internal tests only
 Jun 08      | isuruf  | CentOS 7       | aarch64            | 12.0.1       | GCC 10.3.0        | PASS         | internal tests only
 Jun 08      | isuruf  | CentOS 7       | POWER9             | 12.0.1       | GCC 10.3.0        | PASS         | internal tests only
+Jun 08      | isuruf  | Debian 9       | NVIDIA TITAN V     | 12.0.1       | GCC 10.3.0        | PASS         | CUDA 11.4
+Jun 08      | isuruf  | Debian 9       | NVIDIA TITAN V     | 14.0.4       | GCC 10.3.0        | PASS with pocl/pocl#1061| CUDA 11.4
 
 
 
