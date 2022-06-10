@@ -27,7 +27,7 @@ build for more thorough tests (tier1):
 
 To build the PyOpenCL testsuite, you will need python 3.x + virtualenv + python mako + numpy installed. To build the CLBlast test suite, you will need some other BLAS library installed, such as libopenblas.
 
-Note that only LLVM 14.0 and 13.0 are officially supported by this release (older may work up to 6.0, but any bugs found will be low-priority).
+Note that only LLVM 14.0 and 13.0 are officially supported by this release (older may down to 6.0, but any bugs found will be low-priority).
 
 Please add your results to the test log below, or notice pocl developers (via Issues or the pocl-devel mailing list). Only after "enough" success reports in a row with no known regressions, we will publish the release.
 
@@ -55,6 +55,9 @@ Jun 10      | pekka  | Ubuntu 18.04 LTS | NV Quadro K620 via CUDA | LLVM 14.0.1 
 Jun 10      | pekka  | Ubuntu 18.04 LTS | NV Quadro K620 via CUDA | LLVM 13.0.1 | gcc 7.5.0  | PASS run_cuda_tests | build dir run
 Jun 10      | pekka  | Ubuntu 18.04 LTS | Intel(R) Xeon(R) CPU E5-2620 v4 | 14.0.1       | gcc 7.5.0  | PASS make check_tier1 | build dir run
 Jun 10      | pekka  | Ubuntu 18.04 LTS | Intel(R) Xeon(R) CPU E5-2620 v4 | 13.0.1       | gcc 7.5.0  | PASS make check_tier1 | build dir run
+Jun 10      | pekka  | Ubuntu 18.04 LTS | Intel(R) Xeon(R) CPU E5-2620 v4 | 11.0.1       | gcc 7.5.0  | PASS internal tests | build dir run
+Jun 10      | pekka  | Ubuntu 18.04 LTS | Intel(R) Xeon(R) CPU E5-2620 v4 | 10.0.0       | gcc 7.5.0  | PASS internal tests | build dir run
+Jun 10      | pekka  | Ubuntu 18.04 LTS | Intel(R) Xeon(R) CPU E5-2620 v4 via (P)HSA driver | 13.0.1       | gcc 7.5.0  | PASS run_hsa_tests| build dir run
 
 
 ##### Known Issues
