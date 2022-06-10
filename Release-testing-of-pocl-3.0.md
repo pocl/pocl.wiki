@@ -51,7 +51,8 @@ Jun 09      | isuruf  | macOS/10.13    | Intel Sandybridge  | 12.0.1       | Cla
 Jun 10      | pekka  | Ubuntu 18.04 LTS | TCE 1.25 | 14.0.1       | gcc 7.5.0  | PASS run_tta_tests | build dir run
 Jun 10      | pekka  | Ubuntu 18.04 LTS | TCE 1.25 | 13.0.0       | gcc 7.5.0  | PASS run_tta_tests | build dir run
 Jun 10      | pekka  | Ubuntu 18.04 LTS | NV Quadro K620 via Vulkan | no host drivers | gcc 7.5.0  | PASS run_vulkan_tests | build dir run
-Jun 10      | pekka  | Ubuntu 18.04 LTS | NV Quadro K620 via CUDA | no host drivers | gcc 7.5.0  | PASS run_cuda_tests | build dir run
+Jun 10      | pekka  | Ubuntu 18.04 LTS | NV Quadro K620 via CUDA | LLVM 14.0.1 | gcc 7.5.0  | PASS run_cuda_tests | build dir run
+Jun 10      | pekka  | Ubuntu 18.04 LTS | NV Quadro K620 via CUDA | LLVM 13.0.1 | gcc 7.5.0  | PASS run_cuda_tests | build dir run
 
 
 ##### Known Issues
