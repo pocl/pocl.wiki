@@ -54,6 +54,7 @@ Jun 10      | pekka  | Ubuntu 18.04 LTS | NV Quadro K620 via Vulkan | no host dr
 Jun 10      | pekka  | Ubuntu 18.04 LTS | NV Quadro K620 via CUDA | LLVM 14.0.1 | gcc 7.5.0  | PASS run_cuda_tests | build dir run
 Jun 10      | pekka  | Ubuntu 18.04 LTS | NV Quadro K620 via CUDA | LLVM 13.0.1 | gcc 7.5.0  | PASS run_cuda_tests | build dir run
 Jun 10      | pekka  | Ubuntu 18.04 LTS | Intel(R) Xeon(R) CPU E5-2620 v4 | 14.0.1       | gcc 7.5.0  | PASS make check_tier1 | build dir run
+Jun 10      | pekka  | Ubuntu 18.04 LTS | Intel(R) Xeon(R) CPU E5-2620 v4 | 13.0.1       | gcc 7.5.0  | PASS make check_tier1 | build dir run
 
 
 ##### Known Issues
