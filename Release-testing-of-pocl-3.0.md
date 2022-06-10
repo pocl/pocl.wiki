@@ -50,7 +50,8 @@ Jun 08      | isuruf  | Debian 9       | NVIDIA TITAN V     | 14.0.4       | GCC
 Jun 09      | isuruf  | macOS/10.13    | Intel Sandybridge  | 12.0.1       | Clang 12.0.1      | PASS with [#1062](https://github.com/pocl/pocl/pull/1062) | internal tests only
 Jun 10      | pekka  | Ubuntu 18.04 LTS | TCE 1.25 | 14.0.1       | gcc 7.5.0  | PASS run_tta_tests | build dir run
 Jun 10      | pekka  | Ubuntu 18.04 LTS | TCE 1.25 | 13.0.0       | gcc 7.5.0  | PASS run_tta_tests | build dir run
-Jun 10      | pekka  | Ubuntu 18.04 LTS | NV Quadro K620 via pocl-vulkan | no host drivers | gcc 7.5.0  | PASS run_vulkan_tests | build dir run
+Jun 10      | pekka  | Ubuntu 18.04 LTS | NV Quadro K620 via Vulkan | no host drivers | gcc 7.5.0  | PASS run_vulkan_tests | build dir run
+Jun 10      | pekka  | Ubuntu 18.04 LTS | NV Quadro K620 via CUDA | no host drivers | gcc 7.5.0  | PASS run_cuda_tests | build dir run
 
 
 ##### Known Issues
