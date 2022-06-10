@@ -57,8 +57,10 @@ Jun 10      | pekka  | Ubuntu 18.04 LTS | Intel(R) Xeon(R) CPU E5-2620 v4 | 14.0
 Jun 10      | pekka  | Ubuntu 18.04 LTS | Intel(R) Xeon(R) CPU E5-2620 v4 | 13.0.1       | gcc 7.5.0  | PASS make check_tier1 | build dir run
 Jun 10      | pekka  | Ubuntu 18.04 LTS | Intel(R) Xeon(R) CPU E5-2620 v4 | 11.0.1       | gcc 7.5.0  | PASS internal tests | build dir run
 Jun 10      | pekka  | Ubuntu 18.04 LTS | Intel(R) Xeon(R) CPU E5-2620 v4 | 10.0.0       | gcc 7.5.0  | PASS internal tests | build dir run
+Jun 10      | pekka  | Ubuntu 18.04 LTS | Intel(R) Xeon(R) CPU E5-2620 v4 | 9.0.0       | gcc 7.5.0  | PASS internal tests | build dir run
+Jun 10      | pekka  | Ubuntu 18.04 LTS | Intel(R) Xeon(R) CPU E5-2620 v4 | 8.0.1       | gcc 7.5.0  | PASS internal tests | build dir run
+Jun 10      | pekka  | Ubuntu 18.04 LTS | Intel(R) Xeon(R) CPU E5-2620 v4 | 7.1.0       | gcc 7.5.0  | PASS internal tests | build dir run
 Jun 10      | pekka  | Ubuntu 18.04 LTS | Intel(R) Xeon(R) CPU E5-2620 v4 via (P)HSA driver | 13.0.1       | gcc 7.5.0  | PASS run_hsa_tests| build dir run
-
 
 ##### Known Issues
 * The conformance test suite may not build with some some more recent compilers, see [upstream PR](https://github.com/KhronosGroup/OpenCL-CTS/pull/1430)
