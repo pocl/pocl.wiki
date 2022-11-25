@@ -39,3 +39,5 @@ Nov 22      | jansol  | Ubuntu 22.10   | AMD Ryzen (znver1) | 15.0.2       | GCC
 Nov 23      | jansol  | Ubuntu 22.10   | AMD Ryzen (znver1) | 15.0.2       | GCC 12.2.0-3ubuntu1 | PASS | internal tests only
 
 ##### Known Issues
+
+* Shoc tests can be flaky. If they fail, try repeating the ctest command with `--rerun-failed` and only a single thread (-j1).
