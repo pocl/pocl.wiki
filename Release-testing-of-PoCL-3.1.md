@@ -37,6 +37,7 @@ date        | tester  | OS             | target(s)          | LLVM version | poc
 ---         | ---     | ---            | ------             | ------------ | ----------------- | ------------ | ------
 Nov 22      | jansol  | Ubuntu 22.10   | AMD Ryzen (znver1) | 15.0.2       | GCC 12.2.0-3ubuntu1 | 2 FAIL | internal tests only, see ~~[#1130](../issues/1130)~~
 Nov 23      | jansol  | Ubuntu 22.10   | AMD Ryzen (znver1) | 15.0.2       | GCC 12.2.0-3ubuntu1 | PASS | internal tests only
+Nov 25      | jansol  | Ubuntu 22.10   | AMD Ryzen (znver1) | 15.0.2       | GCC 12.2.0-3ubuntu1 | PASS | tier1 with ENABLE_CONFORMANCE=1
 
 ##### Known Issues
 
