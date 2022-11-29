@@ -38,6 +38,40 @@ date        | tester  | OS             | target(s)          | LLVM version | poc
 Nov 22      | jansol  | Ubuntu 22.10   | AMD Ryzen (znver1) | 15.0.2       | GCC 12.2.0-3ubuntu1 | 2 FAIL | internal tests only, see ~~[#1130](../issues/1130)~~
 Nov 23      | jansol  | Ubuntu 22.10   | AMD Ryzen (znver1) | 15.0.2       | GCC 12.2.0-3ubuntu1 | PASS | internal tests only
 Nov 25      | jansol  | Ubuntu 22.10   | AMD Ryzen (znver1) | 15.0.2       | GCC 12.2.0-3ubuntu1 | PASS | tier1 with ENABLE_CONFORMANCE=1 
+Nov 29      | mbabej  | Ubuntu 20.04   | AMD Ryzen (znver1) | 10           | GCC 9.3.0  | PASS[1] | 
+Nov 29      | mbabej  | Ubuntu 20.04   | AMD Ryzen (znver1) | 10           | GCC 9.3.0  | PASS[1] | -DENABLE_ASAN / ctest -L runtime 
+Nov 29      | mbabej  | Ubuntu 22.04   | AMD Ryzen (znver1) | 10           | GCC 11.3.0 | PASS[1] | -DENABLE_TSAN 
+Nov 29      | mbabej  | Ubuntu 22.04   | AMD Ryzen (znver1) | 10           | GCC 11.3.0 | PASS[1] | -DENABLE_UBSAN=1 -DENABLE_LATEST_CXX_STD=ON
+Nov 29      | mbabej  | Ubuntu 20.04   | AMD Ryzen (znver1) | 10           | GCC 9.3.0  | PASS[1] | -DKERNELLIB_HOST_CPU_VARIANTS=distro -DPOCL_ICD_ABSOLUTE_PATH=OFF -DENABLE_POCL_BUILDING=OFF / install + test + cpack
+Nov 29      | mbabej  | Ubuntu 20.04   | AMD Ryzen (znver1) | 10           | GCC 9.3.0  | PASS[1] | -DENABLE_TESTSUITES=AMDSDK3.0;piglit / ctest -L amdsdk_30\|piglit
+Nov 29      | mbabej  | Ubuntu 20.04   | AMD Ryzen (znver1) | 10           | GCC 9.3.0  | PASS[1] | -DENABLE_TESTSUITES=clFFT;CLBlast;VexCL;CloverLeaf / ctest -L clFFT\|CLBlast\|VexCL\|CloverLeaf
+Nov 29      | mbabej  | Debian 10      | ARM64 / A72        | 10           | GCC 8.3.0   | PASS[1] |
+Nov 29      | mbabej  | Debian 10      | ARM32 / A53        | 10           | GCC 8.3.0   | PASS[1] |
+Nov 29      | mbabej  | Ubuntu 20.04   | AMD Ryzen (znver3) | 15           | GCC 9.4.0   | PASS[1] | -DENABLE_ASAN / ctest -L runtime
+Nov 29      | mbabej  | Ubuntu 22.04   | AMD Ryzen (znver1) | 15           | GCC 11.3.0  | PASS[1] | -DENABLE_TSAN 
+Nov 29      | mbabej  | Ubuntu 22.04   | AMD Ryzen (znver1) | 15           | GCC 11.3.0  | PASS[1] | -DENABLE_UBSAN=1 -DENABLE_LATEST_CXX_STD=ON
+Nov 29      | mbabej  | Ubuntu 20.04   | AMD Ryzen (znver3) | 15           | GCC 9.4.0  | PASS[1] | -DENABLE_TESTSUITES=conformance -DENABLE_CONFORMANCE=ON / ctest -L conformance_suite_micro_spirv
+Nov 29      | mbabej  | Ubuntu 20.04   | AMD Ryzen (znver3) | 15           | GCC 9.4.0  | PASS[1] | -DKERNELLIB_HOST_CPU_VARIANTS=distro -DPOCL_ICD_ABSOLUTE_PATH=OFF -DENABLE_POCL_BUILDING=OFF / install + test + cpack
+Nov 29      | mbabej  | Ubuntu 20.04   | AMD Ryzen (znver3) | 15           | GCC 9.4.0  | PASS[1] | -DENABLE_TESTSUITES=AMDSDK3.0;piglit;conformance;PyOpenCL;IntelSVM / ctest -L amdsdk_30\|piglit\|PyOpenCL\|conformance_suite_micro_main\|IntelSVM
+Nov 29      | mbabej  | Ubuntu 20.04   | AMD Ryzen (znver3) | 15           | GCC 9.4.0  | PASS[1] | -DENABLE_TESTSUITES=clFFT;CLBlast;VexCL;CloverLeaf / ctest -L clFFT\|CLBlast\|VexCL\|CloverLeaf
+Nov 29      | mbabej  | Ubuntu 20.04   | AMD Ryzen (znver3) | 15           | GCC 9.4.0  | PASS[1] | -DDEVELOPER_MODE=ON -DENABLE_RELOCATION=0 -DENABLE_VALGRIND=1 -DENABLE_EXTRA_VALIDITY_CHECKS=1
+Nov 29      | mbabej  | Ubuntu 20.04   | AMD Ryzen (znver3) | 15           | GCC 9.4.0  | PASS[1] | -DSTATIC_LLVM=1
+Nov 29      | mbabej  | Ubuntu 20.04   | AMD Ryzen (znver3) | 15           | GCC 9.4.0  | PASS[1] | -DENABLE_POCL_FLOAT_CONVERSION=ON
+Nov 29      | mbabej  | Ubuntu 20.04   | AMD Ryzen (znver3) | 15           | GCC 9.4.0  | PASS[1] | -DINTEL_SDE_AVX512
+Nov 29      | mbabej  | Ubuntu 20.04   | AMD Ryzen (znver1) | 15           | GCC 9.4.0  | PASS[1] | -DENABLE_SLEEF=0 -DENABLE_CONFORMANCE=0
+Nov 29      | mbabej  | Ubuntu 20.04   | AMD Ryzen (znver1) | 15           | GCC 9.4.0  | PASS[1] | -DHARDENING_ENABLE=1
+Nov 29      | mbabej  | Ubuntu 20.04   | AMD Ryzen (znver1) | 15           | GCC 9.4.0  | PASS[1] | -DDEVELOPER_MODE=ON -DENABLE_RELOCATION=0 -DENABLE_VALGRIND=1 -DENABLE_EXTRA_VALIDITY_CHECKS=1
+Nov 29      | mbabej  | Ubuntu 22.04   | AMD Ryzen (znver1) | NA           | GCC 11.3.0 | PASS[1] | -DENABLE_LLVM=0 -DENABLE_ICD=0 -DENABLE_HOST_CPU_DEVICES=0 -DENABLE_PROXY_DEVICE=1 -DENABLE_PROXY_DEVICE_INTEROP=0 / tools/scripts/run_proxy_tests
+Nov 29      | mbabej  | Ubuntu 22.04   | AMD Ryzen (znver1) + AMD Vega | NA           | GCC 11.3.0 | PASS[1] |  -DENABLE_LLVM=0 -DENABLE_ICD=1 -DENABLE_VULKAN=1 -DENABLE_HOST_CPU_DEVICES=0 / tools/scripts/run_vulkan_tests
+Nov 29      | mbabej  | Debian 10      | ARM64 / A72        | 15           | GCC 8.3.0           | PASS[1] |
+Nov 29      | mbabej  | Debian 10      | ARM32 / A53        | 15           | GCC 8.3.0           | PASS[1] |
+Nov 29      | mbabej  | Debian 10      | ARM32 / A53        | NA           | GCC 8.3.0           | PASS[1] | -DENABLE_LLVM=0 -DENABLE_ICD=1 -DENABLE_HOST_CPU_DEVICES=0 -DENABLE_ACCEL_DEVICE=1 / no tests build only
+Nov 29      | mbabej  | Debian 10      | znver1 / aarch64   | NA           | GCC 8.3.0           | PASS[1] | android cross-compilation / no tests build only
+Nov 29      | mbabej  | Ubuntu 20.04   | znver1 / aarch64   | NA           | GCC 9.3.0           | PASS[1] | linux cross-compilation (without LLVM) / no tests build only
+Nov 29      | mbabej  | Debian 10      | ARM64 / A72        | NA           | GCC 8.3.0           | PASS[1] | -DENABLE_LLVM=0 -DENABLE_ICD=1 -DENABLE_HOST_CPU_DEVICES=1 / no tests build only
+Nov 29      | mbabej  | Debian 10      | ARM64 / A72        | NA           | GCC 8.3.0           | PASS[1] | -DPOCL_DEBUG_MESSAGES:BOOL=OFF -DENABLE_LLVM=0 -DENABLE_ICD=1 -DENABLE_HOST_CPU_DEVICES=1 / no tests build only
+
+[1] Tested wih 3.1 RC1 + PR 1140 @ commit 309b566. All tests run with `ctest -L internal` unless noted otherwise
 
 ##### Known Issues
 
