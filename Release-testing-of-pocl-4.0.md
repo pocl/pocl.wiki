@@ -69,7 +69,7 @@ Jun 5      | mbabej  | Ubuntu 22.04   | Nvidia Quadro K620 | 16           | GCC 
 
 [1] Tested with 4.0 RC1 @ commit 3bddf2496519b5. All tests run with `ctest -L internal` unless noted otherwise
 
-[2] Several tests still ocassionally fail with the LevelZero driver on the Arc A750 (this also depends on the version of LLVM and the LLVM-SPIRV translator): regression/test_llvm_segfault_issue_889_loopvec, kernel/test_copy_signbit_loopvec, kernel/test_isnan_loopvec,
+[2] Several tests might fail with the LevelZero driver on the Arc A750 (this also depends on the version of LLVM and the LLVM-SPIRV translator): regression/test_llvm_segfault_issue_889_loopvec, kernel/test_copy_signbit_loopvec, kernel/test_isnan_loopvec,
     regression/test_program_from_binary_with_local_1_1_1_loopvec, runtime/clCreateKernel, examples/example0_spirv, examples/example1_spirv,
     oneapi_samples,all_simple_sycl_samples,all_dpcpp_book_samples
 
