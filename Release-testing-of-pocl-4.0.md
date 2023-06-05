@@ -58,8 +58,8 @@ Jun 5      | mbabej  | Debian 11   | AMD Ryzen (znver1) | 15           | GCC 10.
 Jun 5      | mbabej  | Debian 11   | AMD Ryzen (znver1) | 16           | GCC 10.2.1  | PASS[1] | -DENABLE_CONFORMANCE=ON "-DENABLE_TESTSUITES=AMDSDK3.0;piglit;conformance;PyOpenCL;IntelSVM;intel-compute-samples" / ctest -L 'amdsdk_30|piglit|PyOpenCL|conformance_suite_micro_main|IntelSVM|intel-compute-samples'
 Jun 5      | mbabej  | Debian 10      | ARM64 / A72        | 15           | GCC 8.3.0    | PASS[1] |
 Jun 5      | mbabej  | Ubuntu 22.04   | ARM64 / A72        | 16           | GCC 11.3.0   | PASS[1] |
-Jun 5      | mbabej  | Ubuntu 22.04   | LevelZero / Intel Arc A750     | 14           | GCC 11.3.0    | FAIL[1] | tools/scripts/run_level0_tests
-Jun 5      | mbabej  | Ubuntu 22.04   | LevelZero / Intel Arc A750     | 15           | GCC 11.3.0    | FAIL[1] | tools/scripts/run_level0_tests
+Jun 5      | mbabej  | Ubuntu 22.04   | LevelZero / Intel Arc A750     | 14           | GCC 11.3.0    | FAIL[2] | tools/scripts/run_level0_tests
+Jun 5      | mbabej  | Ubuntu 22.04   | LevelZero / Intel Arc A750     | 15           | GCC 11.3.0    | FAIL[2] | tools/scripts/run_level0_tests
 Jun 5      | mbabej  | Ubuntu 22.04   | Vulkan / Intel Arc A750        | CLSPV 2022/09  | GCC 11.3.0    | PASS[1] | -DENABLE_LLVM=0 -DENABLE_ICD=1 -DENABLE_VULKAN=1 -DENABLE_HOST_CPU_DEVICES=0 / tools/scripts/run_vulkan_tests
 Jun 5      | mbabej  | Ubuntu 22.04   | TCE                | 15           | GCC 11.3.0    | PASS[1] |  tools/scripts/run_tta_tests
 Jun 5      | mbabej  | Ubuntu 22.04   | Nvidia Quadro K620 | 15           | GCC 9.4.0     | PASS[1] | CUDA 11.6, tools/scripts/run_cuda_tests
@@ -68,6 +68,7 @@ Jun 5      | mbabej  | Ubuntu 22.04   | Nvidia Quadro K620 | 16           | GCC 
 ##### Notes
 
 [1] Tested with 4.0 RC1 @ commit 3bddf2496519b5. All tests run with `ctest -L internal` unless noted otherwise
+
 [2] Several tests still ocassionally fail with the LevelZero driver on the Arc A750: regression/test_llvm_segfault_issue_889_loopvec, kernel/test_copy_signbit_loopvec, kernel/test_isnan_loopvec,
     regression/test_program_from_binary_with_local_1_1_1_loopvec, runtime/clCreateKernel, examples/example0_spirv, examples/example1_spirv,
     oneapi_samples,all_simple_sycl_samples,all_dpcpp_book_samples
