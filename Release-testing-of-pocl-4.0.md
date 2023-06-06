@@ -64,6 +64,7 @@ Jun 5      | mbabej  | Ubuntu 22.04   | Vulkan / Intel Arc A750        | CLSPV 2
 Jun 5      | mbabej  | Ubuntu 22.04   | TCE                | 15           | GCC 11.3.0    | PASS[1] |  tools/scripts/run_tta_tests
 Jun 5      | mbabej  | Ubuntu 22.04   | Nvidia Quadro K620 | 15           | GCC 9.4.0     | PASS[1] | CUDA 11.6, tools/scripts/run_cuda_tests
 Jun 5      | mbabej  | Ubuntu 22.04   | Nvidia Quadro K620 | 16           | GCC 9.4.0     | PASS[1] | CUDA 11.6, tools/scripts/run_cuda_tests
+Jun 6      | isuruf  | macOS 10.13    | Intel Core i5      | 15           | Clang 15.0.7  | PASS[3] | `ctest -L internal`
 
 ##### Notes
 
@@ -73,3 +74,4 @@ Jun 5      | mbabej  | Ubuntu 22.04   | Nvidia Quadro K620 | 16           | GCC 
     regression/test_program_from_binary_with_local_1_1_1_loopvec, runtime/clCreateKernel, examples/example0_spirv, examples/example1_spirv,
     oneapi_samples,all_simple_sycl_samples,all_dpcpp_book_samples
 
+[3] 4.0-rc1 with [#1245](https://github.com/pocl/pocl/pull/1245)
