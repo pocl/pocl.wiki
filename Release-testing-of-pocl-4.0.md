@@ -64,9 +64,10 @@ Jun 5      | mbabej  | Ubuntu 22.04   | Vulkan / Intel Arc A750        | CLSPV 2
 Jun 5      | mbabej  | Ubuntu 22.04   | TCE                | 15           | GCC 11.3.0    | PASS[1] |  tools/scripts/run_tta_tests
 Jun 5      | mbabej  | Ubuntu 22.04   | Nvidia Quadro K620 | 15           | GCC 9.4.0     | PASS[1] | CUDA 11.6, tools/scripts/run_cuda_tests
 Jun 5      | mbabej  | Ubuntu 22.04   | Nvidia Quadro K620 | 16           | GCC 9.4.0     | PASS[1] | CUDA 11.6, tools/scripts/run_cuda_tests
-Jun 6      | isuruf  | macOS 10.13    | Intel Core i5      | 15           | Clang 15.0.7  | PASS[3] | `ctest -L internal`
+Jun 6      | isuruf  | macOS 10.13    | Intel (Sandybridge)| 15           | Clang 15.0.7  | PASS[3] | `ctest -L internal`
 Jun 6      | isuruf  | CentOS 7       | IBM 9009-22A (power9)| 15         | GCC 12.1.0    | PASS    | `ctest -L internal`
 Jun 6      | isuruf  | CentOS 7       | ARM64 / Neoverse N1 core   | 15           | GCC 12.1.0    | PASS    | `ctest -L internal`
+Jun 6      | isuruf  | macOS 11.7     | Intel (Ivybridge)  | 15           | Clang 15.0.7  | PASS[3]    | `ctest -L internal`
 
 ##### Notes
 
