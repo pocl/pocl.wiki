@@ -42,3 +42,4 @@ date        | tester  | OS             | target(s)          | LLVM version | poc
 11.12.2023  | mbabej  | Debian Testing | Intel 12900        | 16.0.6       | GCC 13.2          | PASS         |
 11.12.2023  | mbabej  | Ubuntu 20.04   | Intel 12900        | 12.0         | GCC 9.4           | PASS         |
 11.12.2023  | mbabej  | Ubuntu 22.04   | Intel 12900        | 13.0.1       | GCC 11.4          | PASS         |
+11.12.2023  | mbabej  | Fedora         | Intel 12900        | 17.0.6       | GCC 13.2.1        | FAIL         | Clang's driver incorrectly detects the resource path (returns /usr/lib64/clang/17, correct is /usr/lib/clang/17)
