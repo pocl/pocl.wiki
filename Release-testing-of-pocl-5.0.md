@@ -40,3 +40,5 @@ date        | tester  | OS             | target(s)          | LLVM version | poc
 11.12.2023  | mbabej  | Debian 11      | Intel 12900        | 13.0.1       | GCC 10.2.1        | PASS         |
 11.12.2023  | mbabej  | Debian 12      | Intel 12900        | 14.0.6       | GCC 12.2          | PASS         |
 11.12.2023  | mbabej  | Debian Testing | Intel 12900        | 16.0.6       | GCC 13.2          | PASS         |
+11.12.2023  | mbabej  | Ubuntu 20.04   | Intel 12900        | 12.0         | GCC 9.4           | PASS         |
+11.12.2023  | mbabej  | Ubuntu 22.04   | Intel 12900        | 13.0.1       | GCC 11.4          | PASS         |
