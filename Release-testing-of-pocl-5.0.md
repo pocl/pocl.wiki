@@ -35,3 +35,8 @@ Please add your results to the test log below, or notice pocl developers (via Gi
 
 date        | tester  | OS             | target(s)          | LLVM version | pocl built with   | results      | notes
 ---         | ---     | ---            | ------             | ------------ | ----------------- | ------------ | ------
+11.12.2023  | mbabej  | Arch Linux     | Intel 12900        | 16.0.6       | GCC 13.2          | PASS         |
+11.12.2023  | mbabej  | Arch Linux     | Intel 12900        | 16.0.6       | GCC 13.2          | PASS         | distro build
+11.12.2023  | mbabej  | Debian 11      | Intel 12900        | 13.0.1       | GCC 10.2.1        | PASS         |
+11.12.2023  | mbabej  | Debian 12      | Intel 12900        | 14.0.6       | GCC 12.2          | PASS         |
+11.12.2023  | mbabej  | Debian Testing | Intel 12900        | 16.0.6       | GCC 13.2          | PASS         |
