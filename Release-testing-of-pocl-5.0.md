@@ -31,6 +31,11 @@ Note that only LLVM 17.0 and 16.0 are officially supported by this release (olde
 
 Please add your results to the test log below, or notice pocl developers (via Github Issues or the pocl-devel mailing list). Only after "enough" success reports in a row with no known regressions, we will publish the release.
 
+## 5.0 [release candidate 2](https://github.com/pocl/pocl/releases/tag/v5.0-RC2)
+
+date        | tester  | OS             | target(s)          | LLVM version | pocl built with   | results      | notes
+---         | ---     | ---            | ------             | ------------ | ----------------- | ------------ | ------
+
 ## 5.0 [release candidate 1](https://github.com/pocl/pocl/releases/tag/v5.0-RC1)
 
 date        | tester  | OS             | target(s)          | LLVM version | pocl built with   | results      | notes
