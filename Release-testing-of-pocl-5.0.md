@@ -4,11 +4,12 @@ Current blockers [here](https://github.com/pocl/pocl/milestone/19)
 
 Detailed build instructions (with interesting build options) [are here](https://github.com/pocl/pocl/tree/release_5_0/doc/sphinx/source/install.rst)
 
-CUDA build instructions [here](https://github.com/pocl/pocl/tree/release_5_0/doc/sphinx/source/cuda.rst)
+Backend-specific build instructions:
 
-Vulkan build instructions [here](https://github.com/pocl/pocl/tree/release_5_0/doc/sphinx/source/vulkan.rst)
-
-Level Zero build instructions [here](https://github.com/pocl/pocl/tree/release_5_0/doc/sphinx/source/level0.rst)
+  * [CUDA](https://github.com/pocl/pocl/tree/release_5_0/doc/sphinx/source/cuda.rst)
+  * [Vulkan](https://github.com/pocl/pocl/tree/release_5_0/doc/sphinx/source/vulkan.rst)
+  * [Level Zero](https://github.com/pocl/pocl/tree/release_5_0/doc/sphinx/source/level0.rst)
+  * [Remote](https://github.com/pocl/pocl/tree/release_5_0/doc/sphinx/source/remote.rst)
 
 Short build (CPU drivers only) & install & test guide:
 
@@ -35,8 +36,9 @@ Please add your results to the test log below, or notice pocl developers (via Gi
 
 date        | tester  | OS             | target(s)          | LLVM version | pocl built with   | results      | notes
 ---         | ---     | ---            | ------             | ------------ | ----------------- | ------------ | ------
-19.12.2023  | pjaaskel | Ubuntu 22.04  | Intel Core i7-1185G7 | 17.0.0rc   | gcc 11.4          | make check OK, install OK (example1) |
+19.12.2023  | pjaaskel | Ubuntu 22.04  | cpu: Intel Core i7-1185G7 | 17.0.0rc   | gcc 11.4          | make check OK, install OK (example1) |
 19.12.2023  | pjaaskel | Ubuntu 22.04  | remote: Intel TigerLake-LP GT2 | n/a | gcc 11.4       | install and remote execution OK (example1) |
+19.12.2023  | pjaaskel | Ubuntu 22.04  | level0: Intel TigerLake-LP GT2 | 15.0.7 | gcc 11.4    | make check with kernel/test_hadd_loopvec and spirv/printf crashing, install OK (example1) |
 
 ## 5.0 [release candidate 1](https://github.com/pocl/pocl/releases/tag/v5.0-RC1)
 
