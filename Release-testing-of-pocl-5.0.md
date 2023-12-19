@@ -35,7 +35,8 @@ Please add your results to the test log below, or notice pocl developers (via Gi
 
 date        | tester  | OS             | target(s)          | LLVM version | pocl built with   | results      | notes
 ---         | ---     | ---            | ------             | ------------ | ----------------- | ------------ | ------
-19.12.2023  | pjaaskel | Ubuntu 22.04  | Intel Core i7-1185G7 | 17.0.0rc   | gcc 11.4          | make check OK, install OK (example1) | 
+19.12.2023  | pjaaskel | Ubuntu 22.04  | Intel Core i7-1185G7 | 17.0.0rc   | gcc 11.4          | make check OK, install OK (example1) |
+19.12.2023  | pjaaskel | Ubuntu 22.04  | remote: Intel TigerLake-LP GT2 | n/a | gcc 11.4       | install and remote execution OK (example1) |
 
 ## 5.0 [release candidate 1](https://github.com/pocl/pocl/releases/tag/v5.0-RC1)
 
