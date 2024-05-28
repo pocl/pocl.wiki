@@ -36,3 +36,11 @@ Please add your results to the test log below, or notice pocl developers (via Gi
 
 date        | tester  | OS             | target(s)          | LLVM version | pocl built with   | results      | notes
 ---         | ---     | ---            | ------             | ------------ | ----------------- | ------------ | ------
+2024/05/24  | mbabej  | Ubuntu 24.04   | i9 12900           | 18.1.3       | GCC 13.2.0        | PASS         |
+2024/05/24  | mbabej  | Ubuntu 22.04   | i9 12900           | 15.0.7       | GCC 11.4.0        | PASS         |
+2024/05/24  | mbabej  | Fedora 40      | i9 12900           | 18.1.1       | GCC 14.1.1        | FAIL         | [1]
+2024/05/24  | mbabej  | Debian 12      | i9 12900           | 14.0.6       | GCC 12.2.0        | PASS         |
+2024/05/24  | mbabej  | Debian 11      | i9 12900           | 16.0.6       | GCC 10.2.1        | PASS         |
+2024/05/24  | mbabej  | Arch Linux     | i9 12900           | 17.0.6       | GCC 14.1.1        | PASS         |
+
+
