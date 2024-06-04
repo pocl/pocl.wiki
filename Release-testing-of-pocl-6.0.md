@@ -32,6 +32,12 @@ Note that only LLVM 18.0 and 17.0 are officially supported by this release (olde
 
 Please add your results to the test log below, or notice pocl developers (via Github Issues or the pocl-devel mailing list). Only after "enough" success reports in a row with no known regressions, we will publish the release.
 
+## 6.0 [release candidate 2](https://github.com/pocl/pocl/releases/tag/v6.0-RC2)
+
+date        | tester  | OS             | target(s)          | LLVM version | pocl built with   | results      | notes
+---         | ---     | ---            | ------             | ------------ | ----------------- | ------------ | ------
+2024/06/04  | pjaaskel  | Ubuntu 22.04.2   | i7-1185G7        | 15.0.7       | GCC 11.4.0        | `make check` PASS    |
+
 ## 6.0 [release candidate 1](https://github.com/pocl/pocl/releases/tag/v6.0-RC1)
 
 date        | tester  | OS             | target(s)          | LLVM version | pocl built with   | results      | notes
