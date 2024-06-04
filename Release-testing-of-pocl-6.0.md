@@ -34,9 +34,10 @@ Please add your results to the test log below, or notice pocl developers (via Gi
 
 ## 6.0 [release candidate 2](https://github.com/pocl/pocl/releases/tag/v6.0-RC2)
 
-date        | tester  | OS             | target(s)          | LLVM version | pocl built with   | results      | notes
----         | ---     | ---            | ------             | ------------ | ----------------- | ------------ | ------
-2024/06/04  | pjaaskel  | Ubuntu 22.04.2   | i7-1185G7        | 15.0.7       | GCC 11.4.0        | `make check` PASS    |
+date        | tester  | OS             | target(s)                          | LLVM version | pocl built with   | results      | notes
+---         | ---     | ---            | ------                             | ------------ | ----------------- | ------------ | ------
+2024/06/04  | pjaaskel  | Ubuntu 22.04.2   | i7-1185G7                      | 15.0.7       | GCC 11.4.0        | `make check` PASS    |
+2024/06/04  | pjaaskel  | Ubuntu 22.04.2   | Level0:  TigerLake-LP GT2      | 15.0.7       | GCC 11.4.0        | `make check` 1/126 FAIL    | kernel/test_hadd_loopvec timeouts (like usually in my laptop)
 
 ## 6.0 [release candidate 1](https://github.com/pocl/pocl/releases/tag/v6.0-RC1)
 
